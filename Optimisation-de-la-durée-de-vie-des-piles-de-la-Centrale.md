@@ -3,7 +3,7 @@ Proposé par [hexa7](https://forum.hacf.fr/u/hexa7) sur HACF [ici](https://forum
 
 ## Modifications logicielles
 
-### 1) Avec un intervalle de rafraichissement court (60 secondes par exemple) :
+### Avec un intervalle de rafraichissement court (60 secondes par exemple)
 Mentionnée par Emma dans ce [post sur HACF](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/186)). Elle est basée sur [Spook](https://spook.boo/) ([GitHub](https://github.com/frenck/spook)) et permet de faire plusieurs automatisations qui permettent de désactiver (_= pas d'actualisation de l'état, 0 consommation de piles_) et activer l'intégration (_= actualisation de l'état_) à loisir.
 
 -  pour **activer l'alarme** : je clique sur un bouton, Spook active l'intégration `Somfy Protexial`, on attend 30 sec, l'alarme est armée en mode absence, on attend à nouveau 30 sec et une notif de contrôle, avec l'état de l'alarme, est envoyée sur mon téléphone.
@@ -102,7 +102,7 @@ Le seul désavantage de cette solution est qu'on n'a pas l'état des piles et au
 Il est tout a fait possible de remplacer le déclenchement hebdomadaire par un bouton d'activation / désactivation ou de la séparer en deux pour avoir une activation et une désactivation.
 
    
-### 2) Sans rafraichissement :
+### Sans rafraichissement
 - pour **activer l'alarme** : je clique sur un bouton, l'alarme est activée, un le rafraichissement manuel est fait, l'alarme est vue comme armée.
 - pour **s'assurer du rafraichissement des données quand l'alarme est activée** : quand l'alarme est armée et tant qu'elle l'est (boucle while), faire un rafraichissement manuel, attendre 60 secondes
 
