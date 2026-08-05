@@ -6,16 +6,40 @@ Aucune autre alertes que les SMS ne sont émises par l'alarme même via l'applic
 
 | Type de SMS | Rôle | Contournement |
 |-----------|-----------|-----------|
-| test de réseau cyclique  | tous les x jours pour s'assurer de la présence de réseau | Inutile une fois la 2G coupée  |
-| défaut matériel (pile, liaison, arrachement, ...) | présence d'un défaut ou de piles faibles | Notification Home Assistant ou autre (Telegram) | À priori non | Application Home Assistant  |
-| intrusion | détection d'une intrusion (et via quel capteur) | Notification **critique** Home Assistant |
-| mouvement, envoi d'image* | détection de mouvement et envoi des images | Notification **critique** Home Assistant pour le mouvement, la récupération des images ne sera pas possible directement** |
-| environnement | coupure d'électricité (via centrale ou détecteur*) | Notification Home Assistant ou autre (Telegram) **si box Internet et Home Assistant ondulés** |
-| environnement | incendie* ou inondation* | Notification **critique** Home Assistant |
+| test de réseau cyclique 🛜  | tous les x jours pour s'assurer de la présence de réseau | Inutile une fois la 2G coupée  |
+| défaut matériel (pile, liaison, arrachement, ...) 🔧 | présence d'un défaut (ex: piles faibles) | Notification Home Assistant ou autre (Telegram) | À priori non | Application Home Assistant  |
+| intrusion*, mouvement*, bris de vitre* 👣| détection d'une anomalie (et via quel capteur) | Notification **critique** Home Assistant |
+| mouvement avec prise d'images* 🏞️| détection de mouvement et envoi des images | Notification **critique** Home Assistant pour le mouvement, la récupération des images ne sera pas possible directement** |
+| environnement ⚡️ | coupure d'électricité (via centrale ou détecteur*) | Notification Home Assistant ou autre (Telegram) **si box Internet et Home Assistant ondulés** |
+| environnement 🔥💧| incendie*  ou inondation* | Notification **critique** Home Assistant |
 
 *nécessite d'avoir les détecteurs correspondant
 
 **voir tableau ci-dessous
+
+### Mise en place de notifications critiques via Home Assistant
+Une notification critique est une notification qui quelque soit l'état du téléphone (hormis en mode avion), le fera sonner et vibrer. Cela peut être très utile en cas d'intrusion par exemple.
+
+Pré-requis : 
+* application Home Assistant installée sur les téléphones et tablettes concernés
+* iPhone : Réglages > Notifications > Home Assistant > ✅ Sons, ✅ Écran verrouillé, ✅ Bannières, ✅ Alertes critiques
+* Android : Paramètres > Applications > Home Assistant > Batterie > Illimitée ou Ne pas optimiser (pour éviter tout retard de réception)
+* sur le serveur Home Assistant dans le service notification de l'automatisation concernée
+  - pour iPhone, ✅ data et ajouter 
+```
+push:
+  sound:
+    name: default
+    critical: 1
+    volume: 1
+```
+  - pour Android, ✅ data et ajouter 
+```
+ttl: 0
+priority: high
+channel: alarm_stream
+```
+
 
 ## Arrêt des serveurs somfyalarm.eu
 A priori Somfy aurait dans l'idée d'arrêter les serveurs somfyalarm.eu (info d'[unic](https://forum.hacf.fr/u/unic) sur [HACF](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/222)).
