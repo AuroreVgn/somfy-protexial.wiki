@@ -19,6 +19,7 @@ Aucune autre alertes que les SMS ne sont émises par l'alarme même via l'applic
 
 ### Mise en place de notifications critiques via Home Assistant
 Une notification critique est une notification qui quelque soit l'état du téléphone (hormis en mode avion), le fera sonner et vibrer. Cela peut être très utile en cas d'intrusion par exemple.
+Ce mécanisme ne peut pas être reproduit pour des alertes Telegram généré par Home Assistant.
 
 Pré-requis : 
 * application Home Assistant installée sur les téléphones et tablettes concernés
