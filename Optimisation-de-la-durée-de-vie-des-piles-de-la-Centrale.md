@@ -8,6 +8,93 @@ Mentionnée par Emma dans ce [post sur HACF](https://forum.hacf.fr/t/integration
 
 -  pour **activer l'alarme** : je clique sur un bouton, Spook active l'intégration `Somfy Protexial`, on attend 30 sec, l'alarme est armée en mode absence, on attend à nouveau 30 sec et une notif de contrôle, avec l'état de l'alarme, est envoyée sur mon téléphone.
 - pour **désactiver l'alarme** : je clique sur un bouton, l'alarme est désarmée, on attend 30 sec, Spook désactive l'intégration `Somfy Protexial`, on attend à nouveau 30 sec et une notif de contrôle est envoyée sur mon téléphone.
+```
+alias: ALM - Activation HOME
+description: "Activation HOME après load de l'intégration"
+triggers:
+  - trigger: state
+    entity_id:
+      - input_button.alm_activation_mode_home
+conditions:
+  - condition: state
+    entity_id: binary_sensor.centrale
+    state:
+      - unavailable
+      - unknown
+actions:
+  - action: homeassistant.enable_config_entry
+    metadata: {}
+    data:
+      config_entry_id: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 30
+      milliseconds: 0
+  - action: alarm_control_panel.alarm_arm_home
+    metadata: {}
+    target:
+      device_id: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+    data:
+      code: "0000"
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 30
+      milliseconds: 0
+  - action: notify.mobile_app_tel
+    metadata: {}
+    data:
+      title: Alarme en route - Mode "Home"
+      message: |-
+        Alarme en route - Mode "Home"
+        Etat : {{ states('alarm_control_panel.alarme') }}
+mode: single
+```
+
+```
+alias: ALM - Activation AWAY
+description: "Activation AWAY après load de l'intégration"
+triggers:
+  - trigger: state
+    entity_id:
+      - input_button.alm_activation_mode_away
+conditions:
+  - condition: state
+    entity_id: binary_sensor.centrale
+    state:
+      - unavailable
+      - unknown
+actions:
+  - action: homeassistant.enable_config_entry
+    metadata: {}
+    data:
+      config_entry_id: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 30
+      milliseconds: 0
+  - action: alarm_control_panel.alarm_arm_away
+    metadata: {}
+    target:
+      device_id: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+    data:
+      code: "0000"
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 30
+      milliseconds: 0
+  - action: notify.mobile_app_tel
+    metadata: {}
+    data:
+      title: Alarme en route - Mode "Away"
+      message: |-
+        Alarme en route - Mode "Away"
+        Etat : {{ states('alarm_control_panel.alarme') }}
+mode: single
+```
 
 Le seul désavantage de cette solution est qu'on n'a pas l'état des piles et autres éventuels défaut avant d'activer l'alarme.   
 - pour **activer/désactiver l'intégration** : tous les mercredis à 18h, Spook active l'intégration `Somfy Protexial`, on attend 5 min, une notif de contrôle, avec l'état des piles (et autres défauts), est envoyée sur mon téléphone, on attend 30 sec, puis Spook désactive l'intégration `Somfy Protexial`. 
