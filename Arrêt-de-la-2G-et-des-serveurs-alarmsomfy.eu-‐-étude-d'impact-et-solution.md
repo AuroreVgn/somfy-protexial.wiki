@@ -2,15 +2,20 @@
 Un projet d'arrêt national de la 2G est en cours. Les alarmes Protexiom/Protexial (comme beaucoup d'autres) ne fonctionnent qu'en 2G.
 
 L'arrêt de la 2G implique de facto l'arrêt d'envoi des SMS d'alerte de l'alarme qu'ils s'agissent de ceux impliquant un défaut matériel ou une alerte d'intrusion.
+Aucune autre alertes que les SMS ne sont émises par l'alarme même via l'application officiel Somfy.
 
 | Type de SMS | Rôle | Contournement |
 |-----------|-----------|-----------|
 | test de réseau cyclique  | tous les x jours pour s'assurer de la présence de réseau | Inutile une fois la 2G coupée  |
-| défaut matériel (piles, liaison, arrachement, ...) | présence d'un défaut ou de piles faibles | Notification Home Assistant ou autre (Telegram) | À priori non | Application Home Assistant  |
+| défaut matériel (pile, liaison, arrachement, ...) | présence d'un défaut ou de piles faibles | Notification Home Assistant ou autre (Telegram) | À priori non | Application Home Assistant  |
 | intrusion | détection d'une intrusion (et via quel capteur) | Notification **critique** Home Assistant |
-| environment | présence d'un défaut liée à l'environnement de l'habitation tel qu'une coupure d'électricité, un incendie*, une inondation* |
+| mouvement, envoi d'image* | détection de mouvement et envoi des images | Notification **critique** Home Assistant pour le mouvement, la récupération des images ne sera pas possible directement** |
+| environnement | coupure d'électricité (via centrale ou détecteur*) | Notification Home Assistant ou autre (Telegram) **si box Internet et Home Assistant ondulés** |
+| environnement | incendie* ou inondation* | Notification **critique** Home Assistant |
 
 *nécessite d'avoir les détecteurs correspondant
+
+**voir tableau ci-dessous
 
 ## Arrêt des serveurs somfyalarm.eu
 A priori Somfy aurait dans l'idée d'arrêter les serveurs somfyalarm.eu (info d'[unic](https://forum.hacf.fr/u/unic) sur [HACF](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/222)).
