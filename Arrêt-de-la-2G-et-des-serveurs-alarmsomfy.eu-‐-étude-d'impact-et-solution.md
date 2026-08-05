@@ -53,3 +53,6 @@ Voici une étude d'impact.
 | Somfy (application smartphone) | http://mondomaine.alarmsomfy.eu | Utilisateur + identifiant (4 chiffres) + code (4 chiffres)  | Oui | Application Home Assistant | ✅ |
 | consultation d'images (navigateur ou application) | http://mondomaine.alarmsomfy.eu | Adresse mail + Identifiant (4 chiffres) + code (4 chiffres) + mondomaine + Captcha | Oui | À priori aucune | ➡️ |
 | Home Assistant  (navigateur web et application smartphone) | adresse IP locale | Identifiant (4 chiffres) + code (4 chiffres)  | Non |  | ✅ |
+
+### Récupération des images SANS somfyalarm.eu
+Tests et tentatives en cours
