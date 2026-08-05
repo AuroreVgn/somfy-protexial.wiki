@@ -1,5 +1,5 @@
 ## Modifications matérielles 
-Proposé par sur HACF [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/188) et [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/191)
+Proposé par [hexa7](https://forum.hacf.fr/u/hexa7) sur HACF [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/188) et [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/191)
 
 ## Modifications logicielles
 
