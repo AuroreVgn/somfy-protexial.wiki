@@ -103,13 +103,13 @@ Il est tout a fait possible de remplacer le déclenchement hebdomadaire par un b
 
    
 ### Sans rafraichissement
-- pour **activer l'alarme** : je clique sur un bouton, l'alarme est activée, un le rafraichissement manuel est fait, l'alarme est vue comme armée.
+- pour **activer l'alarme** : je clique sur un bouton, l'alarme est activée, un rafraichissement manuel est fait, l'alarme est vue comme armée.
 - pour **s'assurer du rafraichissement des données quand l'alarme est activée** : quand l'alarme est armée et tant qu'elle l'est (boucle while), faire un rafraichissement manuel, attendre 60 secondes
 
 Le problème de cette automatisation est qu'elle ne se déclenchera qu'une fois, lors de l'armement de l'alarme.
-- pour **s'assurer du rafraichissement des données quand l'alarme est activée** : toutes les 60 sec, si l'alarme est armée faire un rafraichissement manuel
+- pour **s'assurer du rafraichissement des données quand l'alarme est activée** : toutes les 60 sec, si l'alarme est armée, faire un rafraichissement manuel
 
-- pour **désactiver l'alarme** : je clique sur un bouton, l'alarme est désactivé, le rafraichissement manuel est fait, l'alarme est vue comme désarmée.
+- pour **désactiver l'alarme** : je clique sur un bouton, l'alarme est désactivée, un rafraichissement manuel est fait, l'alarme est vue comme désarmée.
    
 
 Pour toutes les automatisations, il est possible d'ajouter des notifications (critiques ou non), de remplacer les boutons virtuels par des boutons physiques (qui deviennent des télécommandes), de modifier les délais d'attente, ...
