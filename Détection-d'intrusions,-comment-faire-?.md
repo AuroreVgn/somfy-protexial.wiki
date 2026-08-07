@@ -30,7 +30,7 @@ conditions:
   - condition: or
     conditions:
       - condition: device
-        device_id: **id de du panneau de contrôle de l'alarme**
+        device_id: **id de l'intégration Protexial**
         domain: alarm_control_panel
         entity_id: **id de du panneau de contrôle de l'alarme**
         type: is_armed_away
