@@ -1,14 +1,14 @@
 ## Définition
-Une intrusion correspond au défaut **d'un détecteur agrégé** et **d'un détecteur simple du même type**, c'est-à-dire soit :
+Une intrusion correspond au défaut **d'un détecteur agrégé** et **d'un détecteur du même type**, c'est-à-dire soit :
 
 * à une détection d'ouverture / bris de vitres > `binary_sensor.porte_ou_fenetre` = `ON` et `binary_sensor.do_vitre_ma_piece` = `Problème`+ attribut `door` = `open`
 * à une détection de mouvement > `binary_sensor.mouvement_detecte` = `ON` et `binary_sensor.dm_mvt` = `Problème` + attribut `house` = `domestic fault/intrusion`
 
-suivi ou non de **l'arrachement** d'un capteur voir de la centrale (attribut `tamper`= `open/ripped off`)
+suivi ou non de **l'arrachement** d'un capteur voir de la centrale (attribut `tamper`= `open/ripped off`) > condition facultative
 
-lorsque l'alarme est armée en `mode Absence` ou en `mode Présence` ou en `mode Nuit`.
+lorsque **l'alarme est armée** en `mode Absence` ou en `mode Présence` ou en `mode Nuit`.
 
-Si ces conditions sont réunies alors on est dans le cas d'une intrusion et il faut émettre une notification voir une [alerte critique](https://github.com/AuroreVgn/somfy-protexial/wiki/Arr%C3%AAt-de-la-2G-et-des-serveurs-alarmsomfy.eu-%E2%80%90-%C3%A9tude-d'impact-et-solution#notifications--alertes-critiques-via-home-assistant).
+Si ces conditions ci-dessus sont réunies alors on est dans le cas d'une intrusion et il faut émettre une notification voir une [alerte critique](https://github.com/AuroreVgn/somfy-protexial/wiki/Arr%C3%AAt-de-la-2G-et-des-serveurs-alarmsomfy.eu-%E2%80%90-%C3%A9tude-d'impact-et-solution#notifications--alertes-critiques-via-home-assistant).
 
 ## Automatisation (exemple)
 ### Détection de mouvement
