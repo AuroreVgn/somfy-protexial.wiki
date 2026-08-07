@@ -109,7 +109,7 @@ Il est tout a fait possible de remplacer le déclenchement hebdomadaire par un b
 Le problème de cette automatisation est qu'elle ne se déclenchera qu'une fois, lors de l'armement de l'alarme.
 - pour **s'assurer du rafraichissement des données quand l'alarme est activée** : toutes les 60 sec, si l'alarme est armée faire un rafraichissement manuel
 
-- pour **désactiver l'alarme** : je clique sur un bouton, l'alarme est désactivé, un le rafraichissement manuel est fait, l'alarme est vue comme désarmée.
+- pour **désactiver l'alarme** : je clique sur un bouton, l'alarme est désactivé, le rafraichissement manuel est fait, l'alarme est vue comme désarmée.
    
 
 Pour toutes les automatisations, il est possible d'ajouter des notifications (critiques ou non), de remplacer les boutons virtuels par des boutons physiques (qui deviennent des télécommandes), de modifier les délais d'attente, ...
