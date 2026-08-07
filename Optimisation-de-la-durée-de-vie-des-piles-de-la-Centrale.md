@@ -96,7 +96,7 @@ actions:
 mode: single
 ```
 
-Le seul désavantage de cette solution est qu'on n'a pas l'état des piles et autres éventuels défaut avant d'activer l'alarme.   
+Le seul inconvénient de cette solution est qu'on n'a pas l'état des piles et autres éventuels défauts avant d'activer l'alarme.   
 - pour **activer/désactiver l'intégration** : tous les mercredis à 18h, Spook active l'intégration `Somfy Protexial`, on attend 5 min, une notif de contrôle, avec l'état des piles (et autres défauts), est envoyée sur mon téléphone, on attend 30 sec, puis Spook désactive l'intégration `Somfy Protexial`. 
 
 Il est tout a fait possible de remplacer le déclenchement hebdomadaire par un bouton d'activation / désactivation ou de la séparer en deux pour avoir une activation et une désactivation.
