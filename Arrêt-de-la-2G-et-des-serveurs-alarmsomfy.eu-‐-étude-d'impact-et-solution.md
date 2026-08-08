@@ -51,8 +51,9 @@ Voici une étude d'impact.
 | page web de la centrale  (navigateur web)  | adresse IP locale | Type d'utilisateur prédéfini (Installateur, Utilisateur ou Télésurveilleur) + identifiant (4 chiffres) + code (4 chiffres)  | Non |  | ✅ |
 | Somfy (application smartphone) | adresse IP locale | Utilisateur + identifiant (4 chiffres) + code (4 chiffres)  | À priori non | Application Home Assistant  | ✅  |
 | Somfy (application smartphone) | http://mondomaine.alarmsomfy.eu | Utilisateur + identifiant (4 chiffres) + code (4 chiffres)  | Oui | Application Home Assistant | ✅ |
-| consultation d'images (navigateur ou application) | http://mondomaine.alarmsomfy.eu | Adresse mail + Identifiant (4 chiffres) + code (4 chiffres) + mondomaine + Captcha | Oui | À priori aucune | ➡️ |
+| consultation d'images (navigateur ou application) | http://mondomaine.alarmsomfy.eu | Adresse mail + Identifiant (4 chiffres) + code (4 chiffres) + mondomaine + Captcha | Oui | À priori aucune | voir ci-dessous |
 | Home Assistant  (navigateur web et application smartphone) | adresse IP locale | Identifiant (4 chiffres) + code (4 chiffres)  | Non |  | ✅ |
 
 ### Récupération des images SANS somfyalarm.eu
-Tests et tentatives en cours
+Possible mais complexe ; nécessite la mise en place d'une infrastructure dédiée pour émuler le comportement de _alarmsomfy.eu_.
+Il faut à minima : un équipement pouvant faire serveur DNS, DHCP, FTP et web et la mise en place de VLAN.
