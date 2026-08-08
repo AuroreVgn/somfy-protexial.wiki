@@ -56,4 +56,5 @@ Voici une étude d'impact.
 
 ### Récupération des images SANS somfyalarm.eu
 Possible mais complexe ; nécessite la mise en place d'une infrastructure dédiée pour émuler le comportement de _alarmsomfy.eu_.
+
 Il faut à minima : un équipement pouvant faire serveur DNS, DHCP, FTP et web et la mise en place de VLAN.
