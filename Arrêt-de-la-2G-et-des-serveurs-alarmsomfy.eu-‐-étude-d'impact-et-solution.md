@@ -46,7 +46,7 @@ channel: alarm_stream
 A priori Somfy aurait dans l'idée d'arrêter les serveurs somfyalarm.eu (info d'[unic](https://forum.hacf.fr/u/unic) sur [HACF](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/222)).
 Voici une étude d'impact.
 
-| Accès | Adresse utilisée | Identifiants | Serveurs Somfy nécessaire | Autre moyen d'accès ou de pilotage | Résumé |
+| Accès | Adresse utilisée | Identifiants | Serveurs Somfy nécessaire | Autre moyen d'accès ou de pilotage | Restera fonctionnel |
 |-----------|-----------|-----------|-----------|-----------|----------|
 | page web de la centrale  (navigateur web)  | adresse IP locale | Type d'utilisateur prédéfini (Installateur, Utilisateur ou Télésurveilleur) + identifiant (4 chiffres) + code (4 chiffres)  | Non |  | ✅ |
 | Somfy (application smartphone)* | adresse IP locale | Utilisateur + identifiant (4 chiffres) + code (4 chiffres)  | À priori non | Application Home Assistant  | ✅  |
