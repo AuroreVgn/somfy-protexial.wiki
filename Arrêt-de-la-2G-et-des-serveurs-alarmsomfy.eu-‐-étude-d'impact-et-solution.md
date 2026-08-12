@@ -61,8 +61,7 @@ Voici une étude d'impact.
 Possible mais complexe ; nécessite la mise en place d'une infrastructure dédiée pour émuler le comportement de _alarmsomfy.eu_.
 
 Il faut à minima : 
-* la mise en place port mirroring (pour récupérer certaines informations)
-* l'utilisation de Wireshark (pour récupérer certaines informations)
+* la mise en place port mirroring pour capturer le trafic de l'alarme puis analyser ce trafic via Wireshark (pour récupérer certaines informations)
 * un équipement pouvant faire serveur DNS, DHCP, FTP et web
-* la mise en place de VLAN
+Éventuellement, la mise en place de VLANs.
 
