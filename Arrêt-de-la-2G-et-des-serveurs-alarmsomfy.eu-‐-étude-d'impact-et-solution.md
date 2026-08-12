@@ -65,3 +65,4 @@ Il faut à minima :
 * un équipement pouvant faire serveur DNS, DHCP, FTP et web
 Éventuellement, la mise en place de VLANs.
 
+Il faut donc de TRÈS BONNES CONNAISSANCES EN INFORMATIQUE (RÉSEAU ET SYSTÈME). Si l'aventure vous tente n'hésitez pas à me contacter en ouvrant une issue sur [ce repos](https://github.com/AuroreVgn/somfy-protexial).
