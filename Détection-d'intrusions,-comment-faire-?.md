@@ -35,6 +35,12 @@ conditions:
         entity_id: **id de du panneau de contrôle de l'alarme**
         type: is_armed_away
         enabled: true
+      - condition: device
+        device_id: **id de l'intégration Protexial**
+        domain: alarm_control_panel
+        entity_id: **id de du panneau de contrôle de l'alarme**
+        type: is_triggered
+        enabled: true
     enabled: true
 actions:
   - delay:
@@ -106,6 +112,11 @@ conditions:
         domain: alarm_control_panel
         entity_id: **id de du panneau de contrôle de l'alarme**
         type: is_armed_away
+      - condition: device
+        device_id: **id de l'intégration Protexial**
+        domain: alarm_control_panel
+        entity_id: **id de du panneau de contrôle de l'alarme**
+        type: is_triggered
     enabled: true
 actions:
   - delay:
