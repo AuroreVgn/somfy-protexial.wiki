@@ -6,7 +6,7 @@ Une intrusion correspond au défaut **d'un détecteur agrégé** et **d'un déte
 
 suivi ou non de **l'arrachement** d'un capteur voir de la centrale (attribut `tamper`= `open/ripped off`) > condition facultative
 
-lorsque **l'alarme est armée** en `mode Absence` ou en `mode Présence` ou en `mode Nuit`.
+lorsque **l'alarme est armée** en `mode Absence` ou en `mode Présence` ou en `mode Nuit` une intrusion provoque un passage à l'état **Declenché** / **Triggered**.
 
 Si ces conditions ci-dessus sont réunies alors on est dans le cas d'une intrusion et il faut émettre une notification voir une [alerte critique](https://github.com/AuroreVgn/somfy-protexial/wiki/Arr%C3%AAt-de-la-2G-et-des-serveurs-alarmsomfy.eu-%E2%80%90-%C3%A9tude-d'impact-et-solution#notifications--alertes-critiques-via-home-assistant).
 
