@@ -101,7 +101,45 @@ Le seul inconvénient de cette solution est qu'on n'a pas l'état des piles et a
 
 Il est tout a fait possible de remplacer le déclenchement hebdomadaire par un bouton d'activation / désactivation ou de la séparer en deux pour avoir une activation et une désactivation.
 
-   
+### Avec un intervalle de rafraichissement variable
+L’intervalle de rafraîchissement est également disponible sous la forme d’une entité `number`. Sa valeur peut être modifiée directement depuis l’interface ou par une automatisation afin d’adapter dynamiquement la fréquence d’interrogation de la centrale pour limiter sa consommation de piles .
+La valeur définie lors de la configuration de l’intégration est utilisée comme valeur initiale. Toute modification effectuée ensuite via l’entité est conservée après un rechargement de l’intégration ou un redémarrage de Home Assistant.
+
+A l'instar de la valeur configurée lors de mise en place de l'intégration, elle peut être comprise entre 0 et 86 400 secondes (24 h).
+* 0 : désactive le rafraîchissement automatique ; le bouton de rafraîchissement manuel reste utilisable.
+* 30 : rafraîchissement toutes les 30 secondes.
+* 3600 : rafraîchissement toutes les heures.
+* 86400 : rafraîchissement toutes les 24 heures.
+
+Cette entité permet par exemple d’utiliser une fréquence de rafraîchissement plus élevée lorsque l’alarme est activée et de la réduire lorsqu’elle est désactivée, afin de limiter les sollicitations de l’interface web de la centrale. 
+
+`````
+alias: Somfy - Adapter le refresh
+triggers:
+  - trigger: state
+    entity_id: alarm_control_panel.alarme
+
+actions:
+  - choose:
+      - conditions:
+          - condition: template
+            value_template: >
+              {{ states('alarm_control_panel.alarme')
+                 in ['armed_away', 'armed_home', 'armed_night'] }}
+        sequence:
+          - action: number.set_value
+            target:
+              entity_id: number.somfy_protexial_intervalle_actualisation
+            data:
+              value: 30
+    default:
+      - action: number.set_value
+        target:
+          entity_id: number.somfy_protexial_intervalle_actualisation
+        data:
+          value: 3600
+`````
+
 ### Sans rafraichissement
 - pour **activer l'alarme** : je clique sur un bouton, l'alarme est activée, un rafraichissement manuel est fait, l'alarme est vue comme armée.
 - pour **s'assurer du rafraichissement des données quand l'alarme est activée** : quand l'alarme est armée et tant qu'elle l'est (boucle while), faire un rafraichissement manuel, attendre 60 secondes
