@@ -27,13 +27,13 @@ Pré-requis :
 * Android : Paramètres > Applications > Home Assistant > Batterie > Illimitée ou Ne pas optimiser (pour éviter tout retard de réception)
 * sur le serveur Home Assistant dans le service notification de l'automatisation concernée
   - pour iPhone, ✅ data et ajouter 
-```
+```yaml
 push:
   sound:
     name: default
     critical: 1
     volume: 1
-```
+```yaml
   - pour Android, ✅ data et ajouter 
 ```
 ttl: 0
