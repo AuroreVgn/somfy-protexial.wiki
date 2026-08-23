@@ -33,9 +33,9 @@ push:
     name: default
     critical: 1
     volume: 1
-```yaml
-  - pour Android, ✅ data et ajouter 
 ```
+  - pour Android, ✅ data et ajouter 
+```yaml
 ttl: 0
 priority: high
 channel: alarm_stream
