@@ -1,6 +1,6 @@
 Pour activer le mode débug de l'intégration avec les requêtes HTTP, ajouter dans configuration.yaml
 
-```
+```yaml
 logger:
   default: warning
 
