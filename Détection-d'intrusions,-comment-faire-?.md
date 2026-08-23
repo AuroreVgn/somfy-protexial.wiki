@@ -12,7 +12,7 @@ Si ces conditions ci-dessus sont réunies alors on est dans le cas d'une intrusi
 
 ## Automatisation (exemple)
 ### Détection de mouvement
-```
+```yaml
 alias: Mouvement détecté
 description: ''
 triggers:
@@ -78,7 +78,7 @@ mode: single
 ````
 
 ### Détection d'ouverture
-````
+````yaml
 alias: Ouverture détectée
 description: ''
 triggers:
