@@ -8,7 +8,7 @@ Mentionnée par Emma dans ce [post sur HACF](https://forum.hacf.fr/t/integration
 
 -  pour **activer l'alarme** : je clique sur un bouton, Spook active l'intégration `Somfy Protexial`, on attend 30 sec, l'alarme est armée en mode absence, on attend à nouveau 30 sec et une notif de contrôle, avec l'état de l'alarme, est envoyée sur mon téléphone.
 - pour **désactiver l'alarme** : je clique sur un bouton, l'alarme est désarmée, on attend 30 sec, Spook désactive l'intégration `Somfy Protexial`, on attend à nouveau 30 sec et une notif de contrôle est envoyée sur mon téléphone.
-```
+```yaml
 alias: ALM - Activation HOME
 description: "Activation HOME après load de l'intégration"
 triggers:
@@ -52,7 +52,7 @@ actions:
 mode: single
 ```
 
-```
+```yaml
 alias: ALM - Activation AWAY
 description: "Activation AWAY après load de l'intégration"
 triggers:
@@ -113,7 +113,7 @@ A l'instar de la valeur configurée lors de mise en place de l'intégration, ell
 
 Cette entité permet par exemple d’utiliser une fréquence de rafraîchissement plus élevée lorsque l’alarme est activée et de la réduire lorsqu’elle est désactivée, afin de limiter les sollicitations de l’interface web de la centrale. 
 
-`````
+`````yaml
 alias: Somfy - Adapter le refresh
 triggers:
   - trigger: state
