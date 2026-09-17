@@ -1,3 +1,6 @@
+## Genèse
+L’alimentation secteur ne sert que pour l’alimentation du module Ethernet et le test de coupure secteur, pas pour alimenter la centrale.
+
 ## Modifications matérielles 
 Proposé par [hexa7](https://forum.hacf.fr/u/hexa7) sur HACF [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/188) et [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/191)
 
