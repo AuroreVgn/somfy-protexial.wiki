@@ -44,6 +44,7 @@ channel: alarm_stream
 
 ## Arrêt des serveurs somfyalarm.eu
 A priori Somfy aurait dans l'idée d'arrêter les serveurs somfyalarm.eu (info d'[unic](https://forum.hacf.fr/u/unic) sur [HACF](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/222)).
+Cette information a été confirmée [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/339).
 Voici une étude d'impact.
 
 | Accès | Adresse utilisée | Identifiants | Serveurs Somfy nécessaire | Autre moyen d'accès ou de pilotage | Restera fonctionnel |
