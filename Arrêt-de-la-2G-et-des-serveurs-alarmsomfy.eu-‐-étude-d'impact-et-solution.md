@@ -7,7 +7,7 @@ Aucune autre alertes que les SMS ne sont émises par l'alarme même via l'applic
 | Type de SMS | Rôle | Contournement | Restera fonctionnel |
 |-----------|-----------|-----------|-----------|
 | test de réseau cyclique 🛜  | tous les x jours pour s'assurer de la présence de réseau | Inutile une fois la 2G coupée  | Inutile |
-| défaut matériel (pile, liaison, arrachement, ...) 🔧 | présence d'un défaut (ex: piles faibles) | Notification Home Assistant ou autre (Telegram) | À priori non | Application Home Assistant  | ✅ |
+| défaut matériel (pile, liaison, arrachement, ...) 🔧 | présence d'un défaut (ex: piles faibles) | Notification Home Assistant ou autre (Telegram) |  ✅ | | Application Home Assistant  | ✅ |
 | intrusion*, mouvement*, bris de vitre* 👣| détection d'une anomalie (et via quel capteur) | Notification **critique** Home Assistant | ✅ |
 | mouvement avec prise d'images* 🏞️| détection de mouvement et envoi des images | Notification **critique** Home Assistant pour le mouvement, la récupération des images ne sera pas possible directement** | ✅ |
 | environnement ⚡️ | coupure d'électricité (via centrale ou détecteur*) | Notification Home Assistant ou autre (Telegram) **si box Internet et Home Assistant ondulés** | ✅ |
