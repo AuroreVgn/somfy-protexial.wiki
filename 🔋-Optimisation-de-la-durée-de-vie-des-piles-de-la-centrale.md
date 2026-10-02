@@ -1,3 +1,8 @@
+La centrale peut être sollicitée régulièrement par l’intégration. Cette page regroupe plusieurs stratégies permettant de réduire ces sollicitations selon vos besoins.
+
+> [!TIP]
+> Pour les versions récentes de l’intégration, **l’intervalle de rafraîchissement dynamique** est généralement la solution la plus simple : il permet de conserver l’intégration chargée tout en adaptant la fréquence des requêtes.
+
 ## Genèse
 L’alimentation secteur ne sert que pour l’alimentation du module Ethernet et le test de coupure secteur, pas pour alimenter la centrale.
 
@@ -6,7 +11,7 @@ Proposé par [hexa7](https://forum.hacf.fr/u/hexa7) sur HACF [ici](https://forum
 
 ## Modifications logicielles
 
-### Avec un intervalle de rafraichissement court (60 secondes par exemple)
+### Avec un intervalle de rafraîchissement court (60 secondes par exemple)
 Mentionnée par Emma dans ce [post sur HACF](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/186)). Elle est basée sur [Spook](https://spook.boo/) ([GitHub](https://github.com/frenck/spook)) et permet de faire plusieurs automatisations qui permettent de désactiver (_= pas d'actualisation de l'état, pas de consommation de piles_) et activer l'intégration (_= actualisation de l'état_) à loisir.
 
 -  pour **activer l'alarme** : je clique sur un bouton, Spook active l'intégration `Somfy Protexial`, on attend 30 sec, l'alarme est armée en mode absence, on attend à nouveau 30 sec et une notif de contrôle, avec l'état de l'alarme, est envoyée sur mon téléphone.
@@ -102,13 +107,13 @@ mode: single
 Le seul inconvénient de cette solution est qu'on n'a pas l'état des piles et autres éventuels défauts avant d'activer l'alarme.   
 - pour **activer/désactiver l'intégration** : tous les mercredis à 18h, Spook active l'intégration `Somfy Protexial`, on attend 5 min, une notif de contrôle, avec l'état des piles (et autres défauts), est envoyée sur mon téléphone, on attend 30 sec, puis Spook désactive l'intégration `Somfy Protexial`. 
 
-Il est tout a fait possible de remplacer le déclenchement hebdomadaire par un bouton d'activation / désactivation ou de la séparer en deux pour avoir une activation et une désactivation.
+Il est tout à fait possible de remplacer le déclenchement hebdomadaire par un bouton d'activation / désactivation ou de la séparer en deux pour avoir une activation et une désactivation.
 
-### Avec un intervalle de rafraichissement variable
+### Avec un intervalle de rafraîchissement variable
 L’intervalle de rafraîchissement est également disponible sous la forme d’une entité `number`. Sa valeur peut être modifiée directement depuis l’interface ou par une automatisation afin d’adapter dynamiquement la fréquence d’interrogation de la centrale pour limiter sa consommation de piles .
 La valeur définie lors de la configuration de l’intégration est utilisée comme valeur initiale. Toute modification effectuée ensuite via l’entité est conservée après un rechargement de l’intégration ou un redémarrage de Home Assistant.
 
-A l'instar de la valeur configurée lors de mise en place de l'intégration, elle peut être comprise entre 0 et 86 400 secondes (24 h).
+À l’instar de la valeur configurée lors de mise en place de l'intégration, elle peut être comprise entre 0 et 86 400 secondes (24 h).
 * 0 : désactive le rafraîchissement automatique ; le bouton de rafraîchissement manuel reste utilisable.
 * 30 : rafraîchissement toutes les 30 secondes.
 * 3600 : rafraîchissement toutes les heures.
@@ -116,7 +121,7 @@ A l'instar de la valeur configurée lors de mise en place de l'intégration, ell
 
 Cette entité permet par exemple d’utiliser une fréquence de rafraîchissement plus élevée lorsque l’alarme est activée et de la réduire lorsqu’elle est désactivée, afin de limiter les sollicitations de l’interface web de la centrale. 
 
-`````yaml
+```yaml
 alias: Somfy - Adapter le refresh
 triggers:
   - trigger: state
@@ -141,16 +146,20 @@ actions:
           entity_id: number.somfy_protexial_intervalle_actualisation
         data:
           value: 3600
-`````
+```
 
-### Sans rafraichissement
-- pour **activer l'alarme** : je clique sur un bouton, l'alarme est activée, un rafraichissement manuel est fait, l'alarme est vue comme armée.
-- pour **s'assurer du rafraichissement des données quand l'alarme est activée** : quand l'alarme est armée et tant qu'elle l'est (boucle while), faire un rafraichissement manuel, attendre 60 secondes
+### Sans rafraîchissement
+- pour **activer l'alarme** : je clique sur un bouton, l'alarme est activée, un rafraîchissement manuel est fait, l'alarme est vue comme armée.
+- pour **s'assurer du rafraîchissement des données quand l'alarme est activée** : quand l'alarme est armée et tant qu'elle l'est (boucle while), faire un rafraîchissement manuel, attendre 60 secondes
 
 Le problème de cette automatisation est qu'elle ne se déclenchera qu'une fois, lors de l'armement de l'alarme.
-- pour **s'assurer du rafraichissement des données quand l'alarme est activée** : toutes les 60 sec, si l'alarme est armée, faire un rafraichissement manuel
+- pour **s'assurer du rafraîchissement des données quand l'alarme est activée** : toutes les 60 sec, si l'alarme est armée, faire un rafraîchissement manuel
 
-- pour **désactiver l'alarme** : je clique sur un bouton, l'alarme est désactivée, un rafraichissement manuel est fait, l'alarme est vue comme désarmée.
+- pour **désactiver l'alarme** : je clique sur un bouton, l'alarme est désactivée, un rafraîchissement manuel est fait, l'alarme est vue comme désarmée.
    
 
 Pour toutes les automatisations, il est possible d'ajouter des notifications (critiques ou non), de remplacer les boutons virtuels par des boutons physiques (qui deviennent des télécommandes), de modifier les délais d'attente, ...
+
+---
+
+📡 [Entités et fonctionnalités](Entités-et-fonctionnalités) · ⏸️ [Pause et maintenance](Pause-et-maintenance-des-éléments) · ⬅️ [Accueil](Home)
