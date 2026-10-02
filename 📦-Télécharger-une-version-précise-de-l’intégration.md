@@ -1,3 +1,6 @@
+> [!NOTE]
+> Cette procédure est utile pour tester une version particulière ou revenir temporairement à une version antérieure lors d’un diagnostic.
+
 1. Aller dans HACS, rechercher l'intégration
 
 <img width="840" height="470" alt="image" src="https://github.com/user-attachments/assets/adbc556b-9c80-46f8-9fb4-575e26afabf5" />
@@ -14,3 +17,11 @@
 
 6. Redémarrer Home Assistant si nécessaire
 
+
+
+> [!TIP]
+> Après un retour vers une ancienne version, vérifiez les journaux Home Assistant et la compatibilité de votre configuration avec cette version.
+
+---
+
+🐛 [Mode débug](Mode-débug) · ❓ [FAQ & dépannage](FAQ-et-dépannage) · ⬅️ [Accueil](Home)
