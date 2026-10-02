@@ -34,4 +34,4 @@
 - [Dépôt GitHub](https://github.com/AuroreVgn/somfy-protexial)
 - [Forum HACF](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589)
 - [Soutenir le projet](https://ko-fi.com/aurorevgn)
-- [Notion](https://gentle-suggestion-7c3.notion.site/Mes-projets-Home-Assistant-3eda02eefa8f81a48621c3caeef7fa8e)
+- [Mes autres projets](https://gentle-suggestion-7c3.notion.site/Mes-projets-Home-Assistant-3eda02eefa8f81a48621c3caeef7fa8e)
