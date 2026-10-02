@@ -2,25 +2,28 @@ Cette page donne une vue d’ensemble des principales entités exposées par l�
 
 ## 🚨 Alarme et pilotage
 
-| Type | Fonction |
-| --- | --- |
-| `alarm_control_panel` | Armement en absence, présence et nuit ; désarmement |
-| `cover` | Pilotage des volets lorsque la centrale les expose |
-| `light` | Pilotage des lumières lorsque la centrale les expose |
+| Entité | Description | Version |
+| --- | --- | --- |
+| `alarm_control_panel.alarme` | Modes `armed_away`, `armed_home`, `armed_night` et désarmement | 1.2.4 |
+| `cover.volets` | Ouverture, fermeture et arrêt. Pas de contrôle de position | 1.2.4 |
+| `light.lumieres` | Allumage / extinction. L’état est maintenu par l’intégration | 1.2.4 |
 
 ## 🩺 État global et diagnostics
 
-L’intégration expose notamment des informations agrégées concernant :
-
-- les batteries ;
-- le boîtier / l’autoprotection ;
-- la communication radio ;
-- la communication GSM ;
-- les mouvements ;
-- les portes et fenêtres ;
-- les caméras ;
-- le niveau et l’opérateur GSM ;
-- la dernière synchronisation.
+| Entité | Description | Version |
+| --- | --- | --- |
+| `binary_sensor.batterie` | État agrégé des batteries des éléments | 1.2.4 |
+| `binary_sensor.boitier` | État du boîtier | 1.2.4 |
+| `binary_sensor.communication_radio` | État de la communication radio | 1.2.4 |
+| `binary_sensor.communication_gsm` | État de la communication GSM | 1.2.4 |
+| `binary_sensor.mouvement_detecte` | Détection de mouvement | 1.2.4 |
+| `binary_sensor.porte_ou_fenetre` | État d’ouverture d’une porte ou fenêtre | 1.2.4 |
+| `binary_sensor.camera` | État de connexion de la caméra | 1.2.4 |
+| `sensor.signal_gsm_5` | Puissance du signal GSM sur 5 | 1.2.6 |
+| `sensor.operateur_gsma` | Opérateur GSM | 1.2.6 |
+| `sensor.alarme_derniere_sync` | Dernière synchronisation avec l’alarme | 2.0.7 |
+| `sensor.date_et_heure_de_la_centrale` | Dernière date et heure lues dans la centrale | 2.1.x |
+| `sensor.journal_des_evenements` | Dernier événement + 10 événements récents dans `events` | 2.2.0 |
 
 ## 🧩 Éléments individuels
 
@@ -35,18 +38,36 @@ Selon le type d’élément, les attributs peuvent indiquer :
 - 🚪 l’état d’ouverture ;
 - ⏸️ l’état de pause.
 
-Ces attributs sont visibles dans **Détails** dans Home Assistant et peuvent être utilisés dans des cartes ou des automatisations.
+| Entité / modèle | Équipement | Attributs principaux | Version |
+| --- | --- | --- | --- |
+| `binary_sensor.do_ouvt_xxx` | Ouverture de porte | batterie, liaison, erreur, arrachement, ouverture, pause | 2.0.0 |
+| `binary_sensor.do_vitre_ouvt_xxx` | Fenêtre / bris de vitre | batterie, liaison, erreur, arrachement, ouverture, pause | 2.0.0 |
+| `binary_sensor.do_gar_xxx` | Porte de garage | batterie, liaison, erreur, arrachement, ouverture, pause | 2.0.0 |
+| `binary_sensor.dm_image_mvt_xxx` | Mouvement avec prise d’images | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
+| `binary_sensor.dm_mvt_xxx` | Détecteur de mouvement | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
+| `binary_sensor.tr_tel_xxx` | Centrale / transmetteur | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
+| `binary_sensor.clavier_clv_xxx` | Clavier | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
+| `binary_sensor.cl_lcd_clv_xxx` | Clavier LCD | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
+| `binary_sensor.sir_ext_xxx` | Sirène extérieure | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
+| `binary_sensor.sir_int_xxx` | Sirène intérieure | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
+| `binary_sensor.d_fumee_fumee_xxx` | Détecteur de fumée | batterie, liaison, erreur, pause | 2.0.0 |
+| `binary_sensor.tc_multi_tlcmd_xxx` | Télécommande multicanaux | liaison, pause | 2.0.0 |
+| `binary_sensor.tc_4_tlcmd_xxx` | Télécommande alarme multizones | liaison, pause | 2.0.0 |
+| `binary_sensor.badge_bdg_axxx` | Badge | liaison, pause | 2.0.0 |
+
+> [!TIP]
+> Ces attributs sont visibles dans **Détails** dans Home Assistant et peuvent être utilisés dans les cartes Lovelace et les automatisations.
 
 ## 🔘 Boutons
 
-Selon la centrale et la version de l’intégration, des boutons permettent notamment :
-
-- de réinitialiser les défauts d’alarme ;
-- de réinitialiser les défauts de liaison radio ;
-- de réinitialiser les défauts de piles ;
-- de forcer une actualisation manuelle ;
-- de lire la date et l’heure de la centrale ;
-- de synchroniser la date et l’heure de la centrale.
+| Entité | Description | Version |
+| --- | --- | --- |
+| `button.reinitialiser_defaut_alarme` | Réinitialise les défauts d’alarme (mouvement, ouverture, arrachement) | 2.0.7 |
+| `button.reinitialiser_defaut_liaison_radio` | Réinitialise les défauts de liaison radio | 2.0.7 |
+| `button.reinitialiser_defaut_piles` | Réinitialise les défauts de piles | 2.0.7 |
+| `button.refresh` | Force une actualisation manuelle | 2.0.13 |
+| `button.lire_la_date_et_l_heure_de_la_centrale` | Lit la date et l’heure de la centrale | 2.1.x |
+| `button.synchroniser_la_date_et_l_heure` | Synchronise la centrale avec l’heure locale de Home Assistant | 2.1.x |
 
 ## 🔄 Intervalle de rafraîchissement dynamique
 
@@ -73,13 +94,15 @@ Lorsque les identifiants **Installateur** sont configurés, l’intégration peu
 
 ## ⚙️ Paramètres généraux de la centrale
 
-Lorsque la centrale les expose et que le compte Installateur est configuré, l’intégration peut proposer des réglages tels que :
+Lorsque la centrale les expose et que le compte Installateur est configuré, l’intégration peut proposer :
 
-- temporisation d’entrée ;
-- DING DONG sur sirène intérieure ;
-- bip sonore du transmetteur ;
-- niveau des bips ;
-- niveau de sonnerie des sirènes.
+| Entité | Description | Paramètre Somfy |
+| --- | --- | --- |
+| `number.temporisation_d_entree` | Temporisation d’entrée, de 1 à 60 secondes | `tempoentree` |
+| `switch.ding_dong_sur_sirene_interieure` | DING DONG sur la sirène intérieure | `kiela` |
+| `switch.bip_sonore_sur_le_transmetteur` | Bip sonore sur le transmetteur | `bipontransmiter` |
+| `select.niveau_des_bips_sonores_des_sirenes` | Niveau des bips : Faible, Moyen ou Fort | `biplevel` |
+| `select.niveau_de_sonnerie_des_sirenes` | Niveau de sonnerie : Faible, Moyen ou Fort | `sirenlevel` |
 
 > [!IMPORTANT]
 > Les entités ne sont créées que si le paramètre correspondant est disponible sur votre centrale.
