@@ -55,7 +55,7 @@ data:
 ```
 
 > [!TIP]
-> Un exemple complet utilisant ces notifications est disponible dans **[Détection d’intrusions](Détection-d'intrusions,-comment-faire-?)**.
+> Un exemple complet utilisant ces notifications est disponible dans **[Détection d’intrusions](Detection-intrusions)**.
 
 ---
 
@@ -91,4 +91,4 @@ Si l'aventure vous tente n'hésitez pas à me contacter en ouvrant une issue sur
 
 ---
 
-🔋 [Optimiser les piles de la centrale](Optimisation-de-la-durée-de-vie-des-piles-de-la-Centrale) · 🚨 [Détection d’intrusions](Détection-d'intrusions,-comment-faire-?) · ⬅️ [Accueil](Home)
+🔋 [Optimiser les piles de la centrale](Optimisation-duree-de-vie-des-piles) · 🚨 [Détection d’intrusions](Detection-intrusions) · ⬅️ [Accueil](Home)

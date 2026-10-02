@@ -34,4 +34,4 @@ Une fois le problème identifié, pensez à retirer ou désactiver les logs trè
 
 ---
 
-❓ [FAQ & dépannage](FAQ-et-dépannage) · 🐛 [Issues GitHub](https://github.com/AuroreVgn/somfy-protexial/issues) · ⬅️ [Accueil](Home)
+❓ [FAQ & dépannage](FAQ-et-depannage) · 🐛 [Issues GitHub](https://github.com/AuroreVgn/somfy-protexial/issues) · ⬅️ [Accueil](Home)

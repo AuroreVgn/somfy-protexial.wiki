@@ -23,9 +23,9 @@ Une solution externe capable d’appuyer physiquement sur le bouton d’une tél
 
 Pour utiliser les événements Somfy dans des automatisations :
 
-- 🚨 [Détection d’intrusions](Détection-d'intrusions,-comment-faire-?)
-- 📜 [Journal des événements](Journal-des-événements)
-- 📡 [Entités et fonctionnalités](Entités-et-fonctionnalités)
+- 🚨 [Détection d’intrusions](Detection-intrusions)
+- 📜 [Journal des événements](Journal-des-evenements)
+- 📡 [Entités et fonctionnalités](Entites-et-fonctionnalites)
 
 ---
 

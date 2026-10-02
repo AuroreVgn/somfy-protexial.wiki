@@ -15,9 +15,9 @@ Ce Wiki regroupe les guides, exemples d’automatisations, solutions techniques 
 
 | 🚀 Bien démarrer | 🏠 Utiliser Home Assistant | 🧰 Maintenance & dépannage |
 | --- | --- | --- |
-| [📦 Installation et configuration](https://github.com/AuroreVgn/somfy-protexial#installation) | [🚨 Détection d’intrusions](Détection-d'intrusions,-comment-faire-?) | [🐛 Mode débug](Mode-débug) |
-| [🛡️ Compatibilité des centrales](Compatibilité-des-centrales) | [🎨 Dashboard](Dashboard) | [📦 Installer une version précise](Télécharger-une-version-précise-de-l'intégration) |
-| [📡 Entités disponibles](Entités-et-fonctionnalités) | [🔗 Couplage avec d’autres systèmes](Couplage-Somfy-Protexiom---Protexial-avec-d'autres-systèmes) | [❓ FAQ & dépannage](FAQ-et-dépannage) |
+| [📦 Installation et configuration](https://github.com/AuroreVgn/somfy-protexial#installation) | [🚨 Détection d’intrusions](Detection-intrusions) | [Mode débug](Mode-debug) |
+| [Compatibilité des centrales](Compatibilite-des-centrales) | [Dashboard](Dashboard) | [📦 Installer une version précise](Telecharger-une-version-precise-de-integration) |
+| [📡 Entités disponibles](Entites-et-fonctionnalites) | [🔗 Couplage avec d’autres systèmes](Couplage-avec-autres-systemes) | [FAQ & dépannage](FAQ-et-depannage) |
 
 ---
 
@@ -27,7 +27,7 @@ Ce Wiki regroupe les guides, exemples d’automatisations, solutions techniques 
 
 L’un des objectifs principaux du projet est de permettre aux centrales Protexial et Protexiom de continuer à rendre service malgré l’évolution de l’écosystème Somfy.
 
-➡️ **[Arrêt de la 2G et des serveurs alarmsomfy.eu — étude d’impact et solutions](Arrêt-de-la-2G-et-des-serveurs-alarmsomfy.eu-‐-étude-d'impact-et-solution)**
+➡️ **[Arrêt de la 2G et des serveurs alarmsomfy.eu — étude d’impact et solutions](Arret-2G-et-serveurs-Somfy)**
 
 Vous y trouverez notamment :
 
@@ -38,7 +38,7 @@ Vous y trouverez notamment :
 
 #### 🔋 Préserver les piles de la centrale
 
-➡️ **[Optimisation de la durée de vie des piles de la centrale](Optimisation-de-la-durée-de-vie-des-piles-de-la-Centrale)**
+➡️ **[Optimisation de la durée de vie des piles de la centrale](Optimisation-duree-de-vie-des-piles)**
 
 Trois approches y sont détaillées :
 
@@ -53,12 +53,12 @@ Trois approches y sont détaillées :
 | Fonction | Documentation |
 | --- | --- |
 | 🚨 Armement / désarmement | [README principal](https://github.com/AuroreVgn/somfy-protexial#readme) |
-| 📡 Capteurs et diagnostics | [Entités et fonctionnalités](Entités-et-fonctionnalités) |
-| 🔄 Rafraîchissement dynamique | [Optimisation des piles](Optimisation-de-la-durée-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraîchissement-variable) |
-| ⏸️ Pause / réactivation des éléments | [Pause et maintenance des éléments](Pause-et-maintenance-des-éléments) |
-| 📜 Journal des événements | [Journal des événements](Journal-des-événements) |
-| ⚙️ Paramètres de la centrale | [Entités et fonctionnalités](Entités-et-fonctionnalités#️-paramètres-généraux-de-la-centrale) |
-| 🕐 Date et heure de la centrale | [Entités et fonctionnalités](Entités-et-fonctionnalités#-date-et-heure-de-la-centrale) |
+| 📡 Capteurs et diagnostics | [Entités et fonctionnalités](Entites-et-fonctionnalites) |
+| 🔄 Rafraîchissement dynamique | [Optimisation des piles](Optimisation-duree-de-vie-des-piles#avec-un-intervalle-de-rafraîchissement-variable) |
+| ⏸️ Pause / réactivation des éléments | [Pause et maintenance des éléments](Pause-et-maintenance-des-elements) |
+| 📜 Journal des événements | [Journal des événements](Journal-des-evenements) |
+| ⚙️ Paramètres de la centrale | [Entités et fonctionnalités](Entites-et-fonctionnalites) |
+| 🕐 Date et heure de la centrale | [Entités et fonctionnalités](Entites-et-fonctionnalites) |
 | 🎨 Cartes et dashboards | [Dashboard](Dashboard) |
 
 ---
@@ -69,13 +69,13 @@ Trois approches y sont détaillées :
 
 Le Wiki contient des exemples d’automatisations permettant de croiser l’état global de l’alarme avec les détecteurs individuels.
 
-➡️ **[Détection d’intrusions : comment faire ?](Détection-d'intrusions,-comment-faire-?)**
+➡️ **[Détection d’intrusions : comment faire ?](Detection-intrusions)**
 
 #### Coupler Somfy avec d’autres équipements
 
 Home Assistant permet d’utiliser l’état de la centrale Somfy avec des équipements provenant d’autres intégrations : caméras, éclairages, volets, notifications, etc.
 
-➡️ **[Couplage Somfy Protexiom / Protexial avec d’autres systèmes](Couplage-Somfy-Protexiom---Protexial-avec-d'autres-systèmes)**
+➡️ **[Couplage Somfy Protexiom / Protexial avec d’autres systèmes](Couplage-avec-autres-systemes)**
 
 ---
 
@@ -83,8 +83,8 @@ Home Assistant permet d’utiliser l’état de la centrale Somfy avec des équi
 
 Avant d’ouvrir un ticket :
 
-1. consultez la **[FAQ & dépannage](FAQ-et-dépannage)** ;
-2. activez si nécessaire le **[mode débug](Mode-débug)** ;
+1. consultez la **[FAQ & dépannage](FAQ-et-depannage)** ;
+2. activez si nécessaire le **[mode débug](Mode-debug)** ;
 3. vérifiez si le problème est déjà présent dans les [Issues GitHub](https://github.com/AuroreVgn/somfy-protexial/issues).
 
 Pour discuter de l’intégration et partager votre expérience :

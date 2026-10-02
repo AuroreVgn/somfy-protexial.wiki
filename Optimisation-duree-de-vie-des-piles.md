@@ -162,4 +162,4 @@ Pour toutes les automatisations, il est possible d'ajouter des notifications (cr
 
 ---
 
-📡 [Entités et fonctionnalités](Entités-et-fonctionnalités) · ⏸️ [Pause et maintenance](Pause-et-maintenance-des-éléments) · ⬅️ [Accueil](Home)
+📡 [Entités et fonctionnalités](Entites-et-fonctionnalites) · ⏸️ [Pause et maintenance](Pause-et-maintenance-des-elements) · ⬅️ [Accueil](Home)

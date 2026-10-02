@@ -14,7 +14,7 @@ Vérifiez d’abord :
 4. si cette valeur est `0`, utilisez le bouton d’actualisation manuelle ;
 5. les journaux Home Assistant.
 
-➡️ [Mode débug](Mode-débug)
+➡️ [Mode débug](Mode-debug)
 
 ## L’interface web de la centrale devient instable
 
@@ -22,13 +22,13 @@ Une fréquence d’interrogation trop élevée peut solliciter fortement l’anc
 
 Évitez de choisir un intervalle inutilement court. Une fréquence variable permet d’interroger davantage la centrale lorsque l’alarme est armée et beaucoup moins lorsqu’elle est désarmée.
 
-➡️ [Optimisation de la durée de vie des piles](Optimisation-de-la-durée-de-vie-des-piles-de-la-Centrale)
+➡️ [Optimisation de la durée de vie des piles](Optimisation-duree-de-vie-des-piles)
 
 ## Les switches `(PAUSE)` n’apparaissent pas
 
 Ils nécessitent les identifiants **Installateur** et une centrale compatible.
 
-➡️ [Pause et maintenance des éléments](Pause-et-maintenance-des-éléments)
+➡️ [Pause et maintenance des éléments](Pause-et-maintenance-des-elements)
 
 ## Le code n’est pas demandé comme prévu
 
@@ -49,23 +49,23 @@ Si cela fonctionne avec la carte native mais pas avec une carte custom, le probl
 
 Cela dépend du mode d’accès utilisé et de la disponibilité des services historiques Somfy. L’intégration Home Assistant, elle, communique localement avec la centrale.
 
-➡️ [Arrêt de la 2G et des serveurs alarmsomfy.eu](Arrêt-de-la-2G-et-des-serveurs-alarmsomfy.eu-‐-étude-d'impact-et-solution)
+➡️ [Arrêt de la 2G et des serveurs alarmsomfy.eu](Arret-2G-et-serveurs-Somfy)
 
 ## Puis-je déclencher directement les sirènes Somfy depuis Home Assistant ?
 
 Aucune commande native de l’interface web permettant de déclencher directement la sirène sans événement d’alarme n’a été identifiée.
 
-➡️ [Couplage avec d’autres systèmes](Couplage-Somfy-Protexiom---Protexial-avec-d'autres-systèmes)
+➡️ [Couplage avec d’autres systèmes](Couplage-avec-autres-systemes)
 
 ## Comment revenir à une ancienne version ?
 
-➡️ [Télécharger une version précise de l’intégration](Télécharger-une-version-précise-de-l'intégration)
+➡️ [Télécharger une version précise de l’intégration](Telecharger-une-version-precise-de-integration)
 
 ## Ma centrale n’est pas dans la liste de compatibilité
 
 Cela ne signifie pas nécessairement qu’elle est incompatible.
 
-➡️ [Compatibilité des centrales](Compatibilité-des-centrales)
+➡️ [Compatibilité des centrales](Compatibilite-des-centrales)
 
 ## Que fournir dans une Issue ?
 

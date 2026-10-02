@@ -20,7 +20,7 @@ Deux exemples sont disponibles :
 - 🧩 [Carte complète à adapter selon le type de capteur](https://github.com/AuroreVgn/somfy-protexial/blob/main/assets/Template%20Home%20Assistant)
 - 💬 [Carte simplifiée proposée par bernardducommun sur HACF](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/295)
 
-Pour comprendre les entités et leurs attributs, consultez également **[Entités et fonctionnalités](Entités-et-fonctionnalités)**.
+Pour comprendre les entités et leurs attributs, consultez également **[Entités et fonctionnalités](Entites-et-fonctionnalites)**.
 
 ---
 

@@ -24,4 +24,4 @@
 
 ---
 
-🐛 [Mode débug](Mode-débug) · ❓ [FAQ & dépannage](FAQ-et-dépannage) · ⬅️ [Accueil](Home)
+🐛 [Mode débug](Mode-debug) · ❓ [FAQ & dépannage](FAQ-et-depannage) · ⬅️ [Accueil](Home)

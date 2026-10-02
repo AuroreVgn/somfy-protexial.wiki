@@ -8,7 +8,7 @@ suivi ou non de **l'arrachement** d'un capteur voire de la centrale (attribut `t
 
 Lorsque **l'alarme est armée** en `mode Absence` ou en `mode Présence` ou en `mode Nuit` une intrusion provoque un passage à l'état **Déclenché** / **Triggered**.
 
-Si ces conditions ci-dessus sont réunies alors on est dans le cas d'une intrusion et il faut émettre une notification, voire une [alerte critique](https://github.com/AuroreVgn/somfy-protexial/wiki/Arr%C3%AAt-de-la-2G-et-des-serveurs-alarmsomfy.eu-%E2%80%90-%C3%A9tude-d'impact-et-solution#notifications--alertes-critiques-via-home-assistant).
+Si ces conditions ci-dessus sont réunies alors on est dans le cas d'une intrusion et il faut émettre une notification, voire une [alerte critique](Arret-2G-et-serveurs-Somfy#notifications--alertes-critiques-via-home-assistant).
 
 ## Automatisation (exemple)
 ### Détection de mouvement
@@ -171,4 +171,4 @@ mode: single
 
 ---
 
-📵 [Notifications critiques et arrêt de la 2G](https://github.com/AuroreVgn/somfy-protexial/wiki/%F0%9F%9A%AB-Arr%C3%AAt-de-la-2G-et-des-serveurs-alarmsomfy.eu---%C3%A9tude-d'impact-et-solution#-notifications--alertes-critiques-via-home-assistant) · ⬅️ [Accueil](https://github.com/AuroreVgn/somfy-protexial/wiki)
+📵 [Notifications critiques et arrêt de la 2G](Arret-2G-et-serveurs-Somfy#-notifications--alertes-critiques-via-home-assistant) · ⬅️ [Accueil](Home)
