@@ -1,5 +1,3 @@
-# 🔗 Couplage Somfy Protexiom / Protexial avec d’autres systèmes
-
 Il est tout à fait possible de coupler l’alarme Somfy, via son intégration Home Assistant, avec d’autres équipements eux-mêmes intégrés à Home Assistant : caméras, éclairages, volets, équipements Tuya, Netatmo, Reolink, etc.
 
 Cela permet par exemple de déclencher des notifications, d’allumer un éclairage ou d’exécuter d’autres automatisations lorsqu’un événement est détecté par l’alarme.
