@@ -171,4 +171,4 @@ mode: single
 
 ---
 
-📵 [Notifications critiques et arrêt de la 2G](Arrêt-de-la-2G-et-des-serveurs-alarmsomfy.eu-‐-étude-d'impact-et-solution#-notifications--alertes-critiques-via-home-assistant) · ⬅️ [Accueil](Home)
+📵 [Notifications critiques et arrêt de la 2G](https://github.com/AuroreVgn/somfy-protexial/wiki/%F0%9F%9A%AB-Arr%C3%AAt-de-la-2G-et-des-serveurs-alarmsomfy.eu---%C3%A9tude-d'impact-et-solution#-notifications--alertes-critiques-via-home-assistant) · ⬅️ [Accueil](https://github.com/AuroreVgn/somfy-protexial/wiki)
