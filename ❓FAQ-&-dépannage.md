@@ -30,6 +30,21 @@ Ils nécessitent les identifiants **Installateur** et une centrale compatible.
 
 ➡️ [Pause et maintenance des éléments](Pause-et-maintenance-des-éléments)
 
+## Le code n’est pas demandé comme prévu
+
+Vérifiez d’abord le comportement avec la carte native Home Assistant
+`alarm_control_panel.alarme`.
+
+Selon la configuration :
+
+- aucun code configuré → aucun code demandé ;
+- code + option « code requis pour l’armement » → code demandé à l’armement et au désarmement ;
+- code sans cette option → code demandé uniquement au désarmement.
+
+Si cela fonctionne avec la carte native mais pas avec une carte custom, le problème vient probablement de la carte Lovelace et non de l’intégration.
+
+➡️ [Voir les tests détaillés dans l’issue #27](https://github.com/AuroreVgn/somfy-protexial/issues/27#issuecomment-5954890305)
+
 ## Puis-je continuer à utiliser l’application Somfy ?
 
 Cela dépend du mode d’accès utilisé et de la disponibilité des services historiques Somfy. L’intégration Home Assistant, elle, communique localement avec la centrale.
