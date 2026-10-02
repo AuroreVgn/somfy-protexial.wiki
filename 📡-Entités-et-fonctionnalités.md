@@ -8,6 +8,35 @@ Cette page donne une vue d’ensemble des principales entités exposées par l�
 | `cover.volets` | Ouverture, fermeture et arrêt. Pas de contrôle de position | 1.2.4 |
 | `light.lumieres` | Allumage / extinction. L’état est maintenu par l’intégration | 1.2.4 |
 
+#### 🔐 Code d’armement et de désarmement
+
+L’intégration permet trois comportements selon la configuration du code :
+
+| Code configuré | Code requis pour l’armement | Comportement |
+| --- | --- | --- |
+| Non | Non | Aucun code demandé |
+| Oui | Oui | Code demandé pour l’armement et le désarmement |
+| Oui | Non | Code demandé uniquement pour le désarmement |
+
+Les réglages se font depuis les options de l’intégration :
+
+- **Code d’armement à 4 chiffres optionnel**
+- **Code requis pour l’armement**
+
+Exemples de comportement observés avec la carte Home Assistant native :
+
+- sans code configuré : aucun code n’est demandé ;
+- code configuré + option activée : code requis pour armer et désarmer ;
+- code configuré + option désactivée : code requis uniquement pour désarmer.
+
+> [!NOTE]
+> Ces comportements ont été testés avec la carte native `alarm_control_panel.alarme` sur ordinateur et mobile.
+
+> [!WARNING]
+> Une carte Lovelace custom peut gérer différemment la demande de code. Si le comportement attendu n’est pas respecté, testez d’abord avec la carte native Home Assistant afin de déterminer si le problème vient de l’intégration ou de la carte personnalisée.
+
+➡️ [Voir le test détaillé dans l’issue #27](https://github.com/AuroreVgn/somfy-protexial/issues/27#issuecomment-5954890305)
+
 ## 🩺 État global et diagnostics
 
 | Entité | Description | Version |
