@@ -6,7 +6,7 @@
 
 - 🛡️ [Compatibilité des centrales](Compatibilité-des-centrales)
 - 📡 [Entités et fonctionnalités](Entités-et-fonctionnalités)
-- ⏸️ [Pause et maintenance](Pause-et-maintenance-des-éléments)
+- ⏸️ [Pause et maintenance des éléments](Pause-et-maintenance-des-éléments)
 - 📜 [Journal des événements](Journal-des-événements)
 
 ### 🏠 Home Assistant
@@ -15,19 +15,22 @@
 - 🎨 [Dashboard](Dashboard)
 - 🔗 [Couplage avec d'autres systèmes](Couplage-Somfy-Protexiom---Protexial-avec-d'autres-systèmes)
 
-### 🔧 Maintenance
+### 🔧 Maintenance & dépannage
 
-- 🔋 [Optimisation des piles](Optimisation-de-la-durée-de-vie-des-piles-de-la-Centrale)
+- 🔋 [Optimisation de la durée de vie des piles](Optimisation-de-la-durée-de-vie-des-piles-de-la-Centrale)
 - 🐛 [Mode débug](Mode-débug)
-- 📦 [Installer une version précise](Télécharger-une-version-précise-de-l'intégration)
+- 📦 [Télécharger une version précise](Télécharger-une-version-précise-de-l'intégration)
 - ❓ [FAQ & dépannage](FAQ-et-dépannage)
 
 ### 📚 Guides
 
-- 📵 [Arrêt 2G & serveurs Somfy](Arrêt-de-la-2G-et-des-serveurs-alarmsomfy.eu-‐-étude-d'impact-et-solution)
+- 📵 [Arrêt de la 2G et des serveurs Somfy](Arrêt-de-la-2G-et-des-serveurs-alarmsomfy.eu-‐-étude-d'impact-et-solution)
 
 ---
 
-🐛 **[Signaler un problème](https://github.com/AuroreVgn/somfy-protexial/issues)**  
-📦 **[Dépôt GitHub](https://github.com/AuroreVgn/somfy-protexial)**  
-☕ **[Ko-fi](https://ko-fi.com/aurorevgn)**
+### 🔗 Liens utiles
+
+- 🐛 [Signaler un problème](https://github.com/AuroreVgn/somfy-protexial/issues)
+- 📦 [Dépôt GitHub](https://github.com/AuroreVgn/somfy-protexial)
+- 💬 [Forum HACF](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589)
+- ☕ [Soutenir le projet](https://ko-fi.com/aurorevgn)
