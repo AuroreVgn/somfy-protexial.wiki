@@ -11,7 +11,7 @@ Ce Wiki regroupe les guides, exemples d’automatisations, solutions techniques 
 
 ---
 
-## 🧭 Accès rapide
+### 🧭 Accès rapide
 
 | 🚀 Bien démarrer | 🏠 Utiliser Home Assistant | 🧰 Maintenance & dépannage |
 | --- | --- | --- |
@@ -21,9 +21,9 @@ Ce Wiki regroupe les guides, exemples d’automatisations, solutions techniques 
 
 ---
 
-## ⭐ Guides essentiels
+### ⭐ Guides essentiels
 
-### 📵 Anticiper la fin de la 2G et des services Somfy
+#### 📵 Anticiper la fin de la 2G et des services Somfy
 
 L’un des objectifs principaux du projet est de permettre aux centrales Protexial et Protexiom de continuer à rendre service malgré l’évolution de l’écosystème Somfy.
 
@@ -36,7 +36,7 @@ Vous y trouverez notamment :
 - les notifications critiques iOS et Android
 - l’impact d’un arrêt des serveurs Somfy
 
-### 🔋 Préserver les piles de la centrale
+#### 🔋 Préserver les piles de la centrale
 
 ➡️ **[Optimisation de la durée de vie des piles de la centrale](Optimisation-de-la-durée-de-vie-des-piles-de-la-Centrale)**
 
@@ -48,7 +48,7 @@ Trois approches y sont détaillées :
 
 ---
 
-## 🏠 Fonctions de l’intégration
+### 🏠 Fonctions de l’intégration
 
 | Fonction | Documentation |
 | --- | --- |
@@ -63,15 +63,15 @@ Trois approches y sont détaillées :
 
 ---
 
-## 🚨 Sécurité et automatisations
+### 🚨 Sécurité et automatisations
 
-### Détecter une intrusion
+#### Détecter une intrusion
 
 Le Wiki contient des exemples d’automatisations permettant de croiser l’état global de l’alarme avec les détecteurs individuels.
 
 ➡️ **[Détection d’intrusions : comment faire ?](Détection-d'intrusions,-comment-faire-?)**
 
-### Coupler Somfy avec d’autres équipements
+#### Coupler Somfy avec d’autres équipements
 
 Home Assistant permet d’utiliser l’état de la centrale Somfy avec des équipements provenant d’autres intégrations : caméras, éclairages, volets, notifications, etc.
 
@@ -79,7 +79,7 @@ Home Assistant permet d’utiliser l’état de la centrale Somfy avec des équi
 
 ---
 
-## 🆘 Besoin d’aide ?
+### 🆘 Besoin d’aide ?
 
 Avant d’ouvrir un ticket :
 
@@ -93,7 +93,7 @@ Pour discuter de l’intégration et partager votre expérience :
 
 ---
 
-## 🤝 Participer
+### 🤝 Participer
 
 Les tests sur d’autres générations de centrales, les retours d’expérience, les corrections de documentation et les contributions au code sont les bienvenus.
 
@@ -101,7 +101,7 @@ Les tests sur d’autres générations de centrales, les retours d’expérience
 
 ---
 
-## ☕ Soutenir le projet
+### ☕ Soutenir le projet
 
 Si cette intégration vous permet de continuer à utiliser votre centrale Somfy et que vous souhaitez soutenir son développement et sa maintenance :
 
