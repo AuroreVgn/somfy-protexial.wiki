@@ -113,13 +113,13 @@ Valeurs typiques :
 
 La valeur choisie est conservée après un rechargement de l’intégration ou un redémarrage de Home Assistant.
 
-➡️ [Exemple d’automatisation pour optimiser les piles](Optimisation-de-la-durée-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraîchissement-variable)
+➡️ [Exemple d’automatisation pour optimiser les piles](https://github.com/AuroreVgn/somfy-protexial/wiki/%F0%9F%94%8B-Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-centrale#avec-un-intervalle-de-rafraîchissement-variable)
 
 ## ⏸️ Pause / réactivation des éléments
 
 Lorsque les identifiants **Installateur** sont configurés, l’intégration peut créer un switch `(PAUSE)` pour les éléments compatibles.
 
-➡️ [Documentation dédiée](Pause-et-maintenance-des-éléments)
+➡️ [Documentation dédiée](https://github.com/AuroreVgn/somfy-protexial/wiki/%E2%8F%B8%EF%B8%8F-Pause-et-maintenance-des-%C3%A9l%C3%A9ments)
 
 ## ⚙️ Paramètres généraux de la centrale
 
@@ -147,8 +147,8 @@ Deux actions permettent, selon la compatibilité de la centrale :
 
 Depuis la version 2.2.0, un sensor expose les événements récents de la centrale.
 
-➡️ [Journal des événements](Journal-des-événements)
+➡️ [Journal des événements](https://github.com/AuroreVgn/somfy-protexial/wiki/%F0%9F%93%9C-Journal-des-%C3%A9v%C3%A9nements)
 
 ---
 
-🎨 [Dashboard](Dashboard) · 🔋 [Optimisation des piles](Optimisation-de-la-durée-de-vie-des-piles-de-la-Centrale) · ⬅️ [Accueil](Home)
+🎨 [Dashboard](https://github.com/AuroreVgn/somfy-protexial/wiki/%F0%9F%8E%A8-Dashboard) · 🔋 [Optimisation des piles](https://github.com/AuroreVgn/somfy-protexial/wiki/%F0%9F%94%8B-Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-centrale) · ⬅️ [Accueil](https://github.com/AuroreVgn/somfy-protexial/wiki)
