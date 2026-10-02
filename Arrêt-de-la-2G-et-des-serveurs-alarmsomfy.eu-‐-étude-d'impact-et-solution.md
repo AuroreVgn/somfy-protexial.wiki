@@ -1,69 +1,94 @@
-## Arrêt de la 2G
-Un projet d'arrêt national de la 2G est en cours. Les alarmes Protexiom/Protexial (comme beaucoup d'autres) ne fonctionnent qu'en 2G.
+Cette page regroupe les impacts identifiés pour les centrales Somfy Protexial / Protexiom et les solutions possibles avec Home Assistant.
 
-L'arrêt de la 2G implique de facto l'arrêt d'envoi des SMS d'alerte de l'alarme qu'ils s'agissent de ceux impliquant un défaut matériel ou une alerte d'intrusion.
-Aucune autre alertes que les SMS ne sont émises par l'alarme même via l'application officiel Somfy.
+> [!IMPORTANT]
+> L’objectif n’est pas de remplacer les fonctions de sécurité intrinsèques de la centrale, mais de conserver autant que possible les fonctions d’alerte, de consultation et d’automatisation autour de celle-ci.
 
-| Type de SMS | Rôle | Contournement | Restera fonctionnel |
-|-----------|-----------|-----------|-----------|
-| test de réseau cyclique 🛜  | tous les x jours pour s'assurer de la présence de réseau | Inutile une fois la 2G coupée  | Inutile |
-| défaut matériel (pile, liaison, arrachement, ...) 🔧 | présence d'un défaut (ex: piles faibles) | Notification Home Assistant ou autre (Telegram) |  ✅ | | Application Home Assistant  | ✅ |
-| intrusion*, mouvement*, bris de vitre* 👣| détection d'une anomalie (et via quel capteur) | Notification **critique** Home Assistant | ✅ |
-| mouvement avec prise d'images* 🏞️| détection de mouvement et envoi des images | Notification **critique** Home Assistant pour le mouvement, la récupération des images ne sera pas possible directement** | ✅ |
-| environnement ⚡️ | coupure d'électricité (via centrale ou détecteur*) | Notification Home Assistant ou autre (Telegram) **si box Internet et Home Assistant ondulés** | ✅ |
-| environnement 🔥💧| incendie*  ou inondation* | Notification **critique** Home Assistant | ✅ |
+## 📡 Arrêt de la 2G
 
-*nécessite d'avoir les détecteurs correspondant
+Un projet d’arrêt national de la 2G est en cours. Les alarmes Protexiom / Protexial équipées d’un module GSM reposent sur la 2G pour leurs communications mobiles.
 
-**voir tableau ci-dessous
+La disparition de la 2G affecte notamment l’envoi des SMS d’alerte de la centrale, qu’il s’agisse d’un défaut matériel ou d’une alerte d’intrusion.
 
-### Notifications / alertes critiques via Home Assistant
-Une notification critique est une notification qui quelque soit l'état du téléphone (hormis en mode avion), le fera sonner et vibrer. Cela peut être très utile en cas d'intrusion par exemple.
-Ce mécanisme ne peut pas être reproduit pour des alertes Telegram générées par Home Assistant.
+| Type d’alerte | Rôle | Contournement possible | Après arrêt 2G |
+| --- | --- | --- | :---: |
+| 🛜 Test réseau cyclique | Vérifier périodiquement la présence du réseau GSM | Devient sans objet une fois la 2G arrêtée | — |
+| 🔧 Défaut matériel | Piles, liaison radio, arrachement… | Notification Home Assistant ou Telegram | ✅ |
+| 👣 Intrusion / mouvement / bris de vitre* | Signaler une anomalie et le capteur concerné | Notification **critique** Home Assistant | ✅ |
+| 🏞️ Mouvement avec prise d’images* | Détection + images | Notification **critique** pour la détection ; récupération des images : voir plus bas | Mouvement : ✅  Images : ⚠️ |
+| ⚡ Coupure secteur* | Détecter une coupure électrique | Notification si Home Assistant et le réseau restent alimentés, par exemple via onduleur | ✅ |
+| 🔥💧 Incendie / inondation* | Alerte environnementale | Notification **critique** Home Assistant | ✅ |
 
-Pré-requis : 
-* application Home Assistant installée sur les téléphones et tablettes concernés
-* iPhone : Réglages > Notifications > Home Assistant > ✅ Sons, ✅ Écran verrouillé, ✅ Bannières, ✅ Alertes critiques
-* Android : Paramètres > Applications > Home Assistant > Batterie > Illimitée ou Ne pas optimiser (pour éviter tout retard de réception)
-* sur le serveur Home Assistant dans le service notification de l'automatisation concernée
-  - pour iPhone, ✅ data et ajouter 
+\* nécessite les détecteurs correspondants.
+
+## 🚨 Notifications / alertes critiques via Home Assistant
+
+Une notification critique peut produire un son même lorsque le téléphone est en mode silencieux, selon le système, ses réglages et les autorisations accordées à l’application Home Assistant.
+
+### Prérequis
+
+- application Home Assistant installée sur les téléphones ou tablettes concernés
+- sur iPhone : autoriser les **Alertes critiques** pour Home Assistant
+- sur Android : vérifier les réglages de batterie et le canal de notification utilisé
+
+### iPhone
+
+Dans l’action de notification :
+
 ```yaml
-push:
-  sound:
-    name: default
-    critical: 1
-    volume: 1
+data:
+  push:
+    sound:
+      name: default
+      critical: 1
+      volume: 1
 ```
-  - pour Android, ✅ data et ajouter 
+
+### Android
+
+Exemple :
+
 ```yaml
-ttl: 0
-priority: high
-channel: alarm_stream
+data:
+  ttl: 0
+  priority: high
+  channel: alarm_stream
 ```
 
+> [!TIP]
+> Un exemple complet utilisant ces notifications est disponible dans **[Détection d’intrusions](Détection-d'intrusions,-comment-faire-?)**.
 
-## Arrêt des serveurs somfyalarm.eu
-A priori Somfy aurait dans l'idée d'arrêter les serveurs somfyalarm.eu (info d'[unic](https://forum.hacf.fr/u/unic) sur [HACF](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/222)).
-Cette information a été confirmée [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/339).
-Voici une étude d'impact.
+---
 
-| Accès | Adresse utilisée | Identifiants | Serveurs Somfy nécessaire | Autre moyen d'accès ou de pilotage | Restera fonctionnel |
-|-----------|-----------|-----------|-----------|-----------|----------|
-| page web de la centrale  (navigateur web)  | adresse IP locale | Type d'utilisateur prédéfini (Installateur, Utilisateur ou Télésurveilleur) + identifiant (4 chiffres) + code (4 chiffres)  | Non |  | ✅ |
-| Somfy (application smartphone)* | adresse IP locale | Utilisateur + identifiant (4 chiffres) + code (4 chiffres)  | À priori non | Application Home Assistant via [intégration](https://github.com/AuroreVgn/somfy-protexial)  | ✅  |
-| Somfy (application smartphone)* | http://mondomaine.alarmsomfy.eu | Utilisateur + identifiant (4 chiffres) + code (4 chiffres)  | Oui | Application Home Assistant via [intégration](https://github.com/AuroreVgn/somfy-protexial) | ✅ |
-| consultation d'images (navigateur ou application) | http://mondomaine.alarmsomfy.eu | Adresse mail + Identifiant (4 chiffres) + code (4 chiffres) + mondomaine + Captcha | Oui | À priori aucune | voir ci-dessous |
-| Home Assistant via [intégration](https://github.com/AuroreVgn/somfy-protexial) (navigateur web et application smartphone) | adresse IP locale | Identifiant (4 chiffres) + code (4 chiffres)  | Non |  | ✅ |
+## ☁️ Arrêt des serveurs alarmsomfy.eu
 
-*risque non nul que l'application soit retirée des stores Apple et Google et/ou incompatible avec les version futures d'iOS et d'Android
+L’arrêt des services distants Somfy a été évoqué puis confirmé dans le [fil HACF consacré à l’intégration](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/339).
 
+L’intégration Home Assistant communique **localement** avec la centrale et ne dépend donc pas de `alarmsomfy.eu` pour son fonctionnement normal.
 
-### Récupération des images SANS somfyalarm.eu
+| Accès | Adresse utilisée | Identifiants | Serveurs Somfy nécessaires | Alternative | Fonctionnement local |
+| --- | --- | --- | :---: | --- | :---: |
+| Interface web de la centrale | Adresse IP locale | Profil + identifiant + code | Non | — | ✅ |
+| Application Somfy en accès local* | Adresse IP locale | Utilisateur + identifiant + code | A priori non | Home Assistant | ✅ |
+| Application Somfy via domaine distant* | `mondomaine.alarmsomfy.eu` | Utilisateur + identifiant + code | Oui | Home Assistant | ⚠️ |
+| Consultation des images | Domaine `alarmsomfy.eu` | Compte + domaine + authentification | Oui | Voir ci-dessous | ⚠️ |
+| Home Assistant via cette intégration | Adresse IP locale | Identifiant + code | Non | — | ✅ |
+
+\* L’application historique peut également devenir indisponible sur les stores ou incompatible avec de futures versions d’iOS / Android.
+
+## 🖼️ Récupération des images sans alarmsomfy.eu
+
 Possible mais complexe ; nécessite la mise en place d'une infrastructure dédiée pour émuler le comportement de _alarmsomfy.eu_.
 
 Il faut à minima : 
 * la mise en place port mirroring pour capturer le trafic de l'alarme puis analyser ce trafic via Wireshark (pour récupérer certaines informations)
 * un équipement pouvant faire serveur DNS, DHCP, FTP et web
-Éventuellement, la mise en place de VLANs.
+Éventuellement, la mise en place de VLANs
 
-Il faut donc de TRÈS BONNES CONNAISSANCES EN INFORMATIQUE (RÉSEAU ET SYSTÈME). Si l'aventure vous tente n'hésitez pas à me contacter en ouvrant une issue sur [ce repos](https://github.com/AuroreVgn/somfy-protexial).
+> [!WARNING]
+> Cette approche demande de **très bonnes connaissances réseau et système**. Elle n’est pas nécessaire au fonctionnement normal de l’intégration Home Assistant.
+
+Si l'aventure vous tente n'hésitez pas à me contacter en ouvrant une issue sur [ce repos](https://github.com/AuroreVgn/somfy-protexial).
+
+---
+
+🔋 [Optimiser les piles de la centrale](Optimisation-de-la-durée-de-vie-des-piles-de-la-Centrale) · 🚨 [Détection d’intrusions](Détection-d'intrusions,-comment-faire-?) · ⬅️ [Accueil](Home)
