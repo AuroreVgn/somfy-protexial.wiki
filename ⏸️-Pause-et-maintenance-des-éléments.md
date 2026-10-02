@@ -10,8 +10,8 @@ Le pilotage normal de l’alarme continue d’utiliser le compte **Utilisateur**
 
 Pour chaque élément compatible, l’intégration crée un switch `(PAUSE)` dans la catégorie **Diagnostic** de l’appareil.
 
-- **ON** → élément actif ;
-- **OFF** → élément en pause.
+- **ON** → élément actif
+- **OFF** → élément en pause
 
 Lors d’une mise en pause ou d’une réactivation, l’intégration utilise temporairement la session Installateur puis reconnecte le compte Utilisateur.
 
