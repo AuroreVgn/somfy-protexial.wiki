@@ -29,8 +29,8 @@ Si votre centrale est prise en charge mais que la pause échoue, ouvrez une Issu
 - logs en mode débug ;
 - comportement observé.
 
-🐛 [Activer le mode débug](Mode-débug) · [Ouvrir une Issue](https://github.com/AuroreVgn/somfy-protexial/issues)
+🐛 [Activer le mode débug](https://github.com/AuroreVgn/somfy-protexial/wiki/%F0%9F%90%9B-Mode-d%C3%A9bug) · [Ouvrir une Issue](https://github.com/AuroreVgn/somfy-protexial/issues)
 
 ---
 
-📡 [Entités et fonctionnalités](Entités-et-fonctionnalités) · ⬅️ [Accueil](Home)
+📡 [Entités et fonctionnalités](https://github.com/AuroreVgn/somfy-protexial/wiki/%F0%9F%93%A1-Entit%C3%A9s-et-fonctionnalit%C3%A9s) · ⬅️ [Accueil](https://github.com/AuroreVgn/somfy-protexial/wiki)
