@@ -37,8 +37,8 @@ Le journal peut notamment servir à :
 > [!NOTE]
 > Pour une détection d’intrusion en temps réel, utilisez d’abord les entités d’état et les détecteurs prévus à cet effet. Le journal constitue surtout une information complémentaire.
 
-➡️ [Détection d’intrusions : comment faire ?](Détection-d'intrusions,-comment-faire-?)
+➡️ [Détection d’intrusions : comment faire ?](https://github.com/AuroreVgn/somfy-protexial/wiki/%F0%9F%9A%A8-D%C3%A9tection-d'intrusions,-comment-faire-%3F)
 
 ---
 
-📡 [Entités et fonctionnalités](Entités-et-fonctionnalités) · ⬅️ [Accueil](Home)
+📡 [Entités et fonctionnalités](https://github.com/AuroreVgn/somfy-protexial/wiki/%F0%9F%93%A1-Entit%C3%A9s-et-fonctionnalit%C3%A9s) · ⬅️ [Accueil](https://github.com/AuroreVgn/somfy-protexial/wiki)
