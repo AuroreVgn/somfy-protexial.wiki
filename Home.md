@@ -1,3 +1,5 @@
+<img width="1300" alt="image" src="https://github.com/user-attachments/assets/3f5d97c9-420e-43ec-b94e-7f1cad68795e" />
+
 Bienvenue dans la documentation complémentaire de l’intégration **Somfy Protexial & Protexiom pour Home Assistant**.
 
 Ce Wiki regroupe les guides, exemples d’automatisations, solutions techniques et retours d’expérience permettant de continuer à utiliser ces centrales Somfy et de les intégrer durablement à Home Assistant.
