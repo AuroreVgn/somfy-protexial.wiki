@@ -15,9 +15,9 @@ Ce Wiki regroupe les guides, exemples d’automatisations, solutions techniques 
 
 | 🚀 Bien démarrer | 🏠 Utiliser Home Assistant | 🧰 Maintenance & dépannage |
 | --- | --- | --- |
-| [📦 Installation et configuration](https://github.com/AuroreVgn/somfy-protexial#installation) | [🚨 Détection d’intrusions](Detection-intrusions) | [Mode débug](Mode-debug) |
-| [Compatibilité des centrales](Compatibilite-des-centrales) | [Dashboard](Dashboard) | [📦 Installer une version précise](Telecharger-une-version-precise-de-integration) |
-| [📡 Entités disponibles](Entites-et-fonctionnalites) | [🔗 Couplage avec d’autres systèmes](Couplage-avec-autres-systemes) | [FAQ & dépannage](FAQ-et-depannage) |
+| [Installation et configuration](https://github.com/AuroreVgn/somfy-protexial#installation) | [Détection d’intrusions](Detection-intrusions) | [Mode débug](Mode-debug) |
+| [Compatibilité des centrales](Compatibilite-des-centrales) | [Dashboard](Dashboard) | [Installer une version précise](Telecharger-une-version-precise-de-integration) |
+| [Entités disponibles](Entites-et-fonctionnalites) | [Couplage avec d’autres systèmes](Couplage-avec-autres-systemes) | [FAQ & dépannage](FAQ-et-depannage) |
 
 ---
 
