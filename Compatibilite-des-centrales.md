@@ -16,6 +16,31 @@ L’intégration prend en charge plusieurs générations de centrales **Somfy Pr
 > [!NOTE]
 > L’absence d’un modèle dans ce tableau ne signifie pas qu’il est incompatible. Cela signifie simplement qu’aucun retour suffisamment précis n’a encore été ajouté.
 
+## 🌍 Langues de l'interface web Somfy
+
+Depuis la version `2.2.1`, l'intégration détecte automatiquement la langue de l'interface web utilisée par la centrale.
+
+| Langue | Préfixe Somfy | État |
+| --- | --- | --- |
+| 🇫🇷 Français | `/fr/` | ✅ Testé |
+| 🇩🇪 Allemand | `/de/` | ✅ Testé |
+| 🇬🇧 Anglais | `/gb/` | ✅ Testé |
+| 🇪🇸 Espagnol | `/sp/` | ✅ Testé |
+| 🇮🇹 Italien | `/it/` | ✅ Testé |
+| 🇳🇱 Néerlandais | `/nl/` | ✅ Testé |
+
+Les six interfaces ont été testées sur une **Somfy Protexial IO 2013 — firmware v10_14**.
+
+> [!NOTE]
+> La langue de l'interface web de la centrale et la langue de Home Assistant sont indépendantes.
+>
+> Par exemple, une centrale configurée en allemand peut être utilisée avec Home Assistant configuré en français.
+
+### Anciennes générations
+
+Le support d'une **Protexial ©2010 — firmware v7_9 — interface allemande** est actuellement en cours de validation.
+Les retours concernant d'autres générations ou langues d'interface sont les bienvenus.
+
 ## Identifier la génération de sa centrale
 
 L’année ou la génération de l’interface apparaît généralement en bas des pages de l’interface web Somfy.
