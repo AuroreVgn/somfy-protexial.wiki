@@ -107,4 +107,10 @@ Les tests sur d’autres générations de centrales, les retours d’expérience
 
 Si cette intégration vous permet de continuer à utiliser votre centrale Somfy et que vous souhaitez soutenir son développement et sa maintenance :
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Soutenir_le_projet-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/aurorevgn)
+<p>
+  <a href="https://ko-fi.com/aurorevgn">
+    <img src="https://storage.ko-fi.com/cdn/kofi4.png?v=3"
+         alt="Soutenir le projet sur Ko-fi"
+         height="45">
+  </a>
+</p>
