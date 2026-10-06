@@ -1,12 +1,14 @@
 Plusieurs solutions permettent d’intégrer proprement la centrale Somfy dans un dashboard Home Assistant.
 
-## Carte Lovelace dédiée
+## 🛡️ Somfy Protexial Card
 
-Une carte dédiée à l’intégration a été **créée par [developpeurbox](https://github.com/developpeurbox)** :
+Une carte Lovelace dédiée permet d'afficher et de piloter l'intégration :
 
-➡️ [somfy-protexial-card](https://github.com/developpeurbox/somfy-protexial-card)
+👉 https://github.com/developpeurbox/somfy-protexial-card
 
-Elle permet de regrouper le statut et le pilotage de l’alarme dans une interface adaptée à l’intégration.
+La carte est conçue pour prendre en charge plusieurs langues et utilise les attributs techniques stables fournis par l'intégration pour identifier automatiquement les équipements.
+
+La langue affichée par la carte suit la langue de Home Assistant lorsqu'une traduction est disponible.
 
 > [!TIP]
 > Vérifiez la documentation et les releases de la carte pour connaître les versions de l’intégration prises en charge.
