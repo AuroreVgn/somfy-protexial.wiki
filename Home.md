@@ -6,10 +6,24 @@ Ce Wiki regroupe les guides, exemples d’automatisations, solutions techniques 
 
 [![GitHub Release](https://img.shields.io/github/v/release/AuroreVgn/somfy-protexial.svg?style=flat-square)](https://github.com/AuroreVgn/somfy-protexial/releases)
 [![HACS](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=flat-square)](https://github.com/AuroreVgn/somfy-protexial)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/aurorevgn)
 
 > [!NOTE]
 > Ce Wiki est principalement rédigé en français. Les traductions et contributions sont les bienvenues.
+
+---
+
+### ☕ Soutenir le projet
+
+Si cette intégration vous permet de continuer à utiliser votre centrale Somfy et que vous souhaitez soutenir son développement et sa maintenance :
+
+<p>
+  <a href="https://ko-fi.com/aurorevgn">
+    <img src="https://storage.ko-fi.com/cdn/kofi4.png?v=3"
+         alt="Soutenir le projet sur Ko-fi"
+         height="45">
+  </a>
+</p>
+
 
 ---
 
@@ -100,17 +114,3 @@ Pour discuter de l’intégration et partager votre expérience :
 Les tests sur d’autres générations de centrales, les retours d’expérience, les corrections de documentation et les contributions au code sont les bienvenus.
 
 🐛 [Signaler un problème](https://github.com/AuroreVgn/somfy-protexial/issues) · 📦 [Dépôt GitHub](https://github.com/AuroreVgn/somfy-protexial)
-
----
-
-### ☕ Soutenir le projet
-
-Si cette intégration vous permet de continuer à utiliser votre centrale Somfy et que vous souhaitez soutenir son développement et sa maintenance :
-
-<p>
-  <a href="https://ko-fi.com/aurorevgn">
-    <img src="https://storage.ko-fi.com/cdn/kofi4.png?v=3"
-         alt="Soutenir le projet sur Ko-fi"
-         height="45">
-  </a>
-</p>
