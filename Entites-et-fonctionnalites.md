@@ -87,6 +87,26 @@ Selon le type d’élément, les attributs peuvent indiquer :
 > [!TIP]
 > Ces attributs sont visibles dans **Détails** dans Home Assistant et peuvent être utilisés dans les cartes Lovelace et les automatisations.
 
+### 🔒 Attributs techniques des éléments
+
+Les capteurs de diagnostic des éléments peuvent notamment exposer les attributs suivants :
+
+- `Battery`
+- `Link`
+- `House`
+- `Tamper`
+- `Door open`
+- `Running`
+- `Zone`
+
+Ces noms sont volontairement conservés comme **clés techniques stables** et ne sont pas traduits en fonction de la langue de Home Assistant.
+
+Cela garantit la compatibilité avec les automatisations, les templates et les cartes Lovelace qui utilisent ces attributs.
+
+> [!IMPORTANT]
+> Il est recommandé d'utiliser ces clés techniques dans les automatisations et templates plutôt que leur traduction affichée par une interface utilisateur.
+
+
 ## 🔘 Boutons
 
 | Entité | Description | Version |
