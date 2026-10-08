@@ -61,7 +61,9 @@ data:
 
 ## ☁️ Arrêt des serveurs alarmsomfy.eu
 
-L’arrêt des services distants Somfy a été évoqué puis confirmé dans le [fil HACF consacré à l’intégration](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/339).
+Ce sujet avait été évoqué sur HACS par une personne travaillant chez Somfy puis confirmé par d'autres membres ayant reçu le mail ci-dessous.
+
+<img width="480" height="1111" alt="image" src="https://github.com/user-attachments/assets/9712d967-e9b7-4e8e-b261-1cdec78e4e38" />
 
 L’intégration Home Assistant communique **localement** avec la centrale et ne dépend donc pas de `alarmsomfy.eu` pour son fonctionnement normal.
 
