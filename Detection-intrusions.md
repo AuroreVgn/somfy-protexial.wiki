@@ -155,14 +155,6 @@ actions:
             priority: high
             channel: alarm_stream
         enabled: true
-      - action: notify.mobile_app_moominpappa
-        metadata: {}
-        data:
-          title: ‼️ 🚨 🔔 Alarme {{ states("binary_sensor.portes_ou_fenetres") }}
-          message: >-
-            Ouverture détectée ! Pour plus d'info, aller voir sur le Dashboard
-            associé !
-        enabled: true
 mode: single
 ```
 
