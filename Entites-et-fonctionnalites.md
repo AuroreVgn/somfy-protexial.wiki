@@ -2,11 +2,11 @@ Cette page donne une vue d’ensemble des principales entités exposées par l�
 
 ## 🚨 Alarme et pilotage
 
-| Entité | Description | Version |
-| --- | --- | --- |
-| `alarm_control_panel.alarme` | Modes `armed_away`, `armed_home`, `armed_night` et désarmement | 1.2.4 |
-| `cover.volets` | Ouverture, fermeture et arrêt. Pas de contrôle de position | 1.2.4 |
-| `light.lumieres` | Allumage / extinction. L’état est maintenu par l’intégration | 1.2.4 |
+| Entité | Description | Version | Code installateur requis |
+| --- | --- | --- | :---: |
+| `alarm_control_panel.alarme` | Modes `armed_away`, `armed_home`, `armed_night` et désarmement | 1.2.4 | Non |
+| `cover.volets` | Ouverture, fermeture et arrêt. Pas de contrôle de position | 1.2.4 | Non |
+| `light.lumieres` | Allumage / extinction. L’état est maintenu par l’intégration | 1.2.4 | Non |
 
 #### 🔐 Code d’armement et de désarmement
 
@@ -58,6 +58,8 @@ Exemples de comportement observés avec la carte Home Assistant native :
 
 Les équipements de la centrale peuvent être représentés individuellement : détecteurs d’ouverture, détecteurs de mouvement, détecteurs avec prise d’images, sirènes, claviers, télécommandes, badges, etc.
 
+La **lecture des capteurs et de leurs attributs**, y compris l’état de pause, ne nécessite pas le code installateur. En revanche, **la commande PAUSE** (mise en pause ou réactivation) nécessite les identifiants Installateur configurés dans l’intégration, pour chaque élément compatible. La centrale / le transmetteur ne dispose pas de commutateur PAUSE.
+
 Selon le type d’élément, les attributs peuvent indiquer :
 
 - 🔋 l’état de la batterie ;
@@ -67,22 +69,22 @@ Selon le type d’élément, les attributs peuvent indiquer :
 - 🚪 l’état d’ouverture ;
 - ⏸️ l’état de pause.
 
-| Entité / modèle | Équipement | Attributs principaux | Version |
-| --- | --- | --- | --- |
-| `binary_sensor.do_ouvt_xxx` | Ouverture de porte | batterie, liaison, erreur, arrachement, ouverture, pause | 2.0.0 |
-| `binary_sensor.do_vitre_ouvt_xxx` | Fenêtre / bris de vitre | batterie, liaison, erreur, arrachement, ouverture, pause | 2.0.0 |
-| `binary_sensor.do_gar_xxx` | Porte de garage | batterie, liaison, erreur, arrachement, ouverture, pause | 2.0.0 |
-| `binary_sensor.dm_image_mvt_xxx` | Mouvement avec prise d’images | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
-| `binary_sensor.dm_mvt_xxx` | Détecteur de mouvement | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
-| `binary_sensor.tr_tel_xxx` | Centrale / transmetteur | batterie, liaison, erreur, arrachement | 2.0.0 |
-| `binary_sensor.clavier_clv_xxx` | Clavier | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
-| `binary_sensor.cl_lcd_clv_xxx` | Clavier LCD | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
-| `binary_sensor.sir_ext_xxx` | Sirène extérieure | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
-| `binary_sensor.sir_int_xxx` | Sirène intérieure | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
-| `binary_sensor.d_fumee_fumee_xxx` | Détecteur de fumée | batterie, liaison, erreur, pause | 2.0.0 |
-| `binary_sensor.tc_multi_tlcmd_xxx` | Télécommande multicanaux | liaison, pause | 2.0.0 |
-| `binary_sensor.tc_4_tlcmd_xxx` | Télécommande alarme multizones | liaison, pause | 2.0.0 |
-| `binary_sensor.badge_bdg_axxx` | Badge | liaison, pause | 2.0.0 |
+| Entité / modèle | Équipement | Attributs principaux | Version | Code installateur requis | PAUSE (code installateur requis) |
+| --- | --- | --- | --- | :---: | :---: |
+| `binary_sensor.do_ouvt_xxx` | Ouverture de porte | batterie, liaison, erreur, arrachement, ouverture, pause | 2.0.0 | Non | Oui, si compatible |
+| `binary_sensor.do_vitre_ouvt_xxx` | Fenêtre / bris de vitre | batterie, liaison, erreur, arrachement, ouverture, pause | 2.0.0 | Non | Oui, si compatible |
+| `binary_sensor.do_gar_xxx` | Porte de garage | batterie, liaison, erreur, arrachement, ouverture, pause | 2.0.0 | Non | Oui, si compatible |
+| `binary_sensor.dm_image_mvt_xxx` | Mouvement avec prise d’images | batterie, liaison, erreur, arrachement, pause | 2.0.0 | Non | Oui, si compatible |
+| `binary_sensor.dm_mvt_xxx` | Détecteur de mouvement | batterie, liaison, erreur, arrachement, pause | 2.0.0 | Non | Oui, si compatible |
+| `binary_sensor.tr_tel_xxx` | Centrale / transmetteur | batterie, liaison, erreur, arrachement | 2.0.0 | Non | Non disponible |
+| `binary_sensor.clavier_clv_xxx` | Clavier | batterie, liaison, erreur, arrachement, pause | 2.0.0 | Non | Oui, si compatible |
+| `binary_sensor.cl_lcd_clv_xxx` | Clavier LCD | batterie, liaison, erreur, arrachement, pause | 2.0.0 | Non | Oui, si compatible |
+| `binary_sensor.sir_ext_xxx` | Sirène extérieure | batterie, liaison, erreur, arrachement, pause | 2.0.0 | Non | Oui, si compatible |
+| `binary_sensor.sir_int_xxx` | Sirène intérieure | batterie, liaison, erreur, arrachement, pause | 2.0.0 | Non | Oui, si compatible |
+| `binary_sensor.d_fumee_fumee_xxx` | Détecteur de fumée | batterie, liaison, erreur, pause | 2.0.0 | Non | Oui, si compatible |
+| `binary_sensor.tc_multi_tlcmd_xxx` | Télécommande multicanaux | liaison, pause | 2.0.0 | Non | Oui, si compatible |
+| `binary_sensor.tc_4_tlcmd_xxx` | Télécommande alarme multizones | liaison, pause | 2.0.0 | Non | Oui, si compatible |
+| `binary_sensor.badge_bdg_axxx` | Badge | liaison, pause | 2.0.0 | Non | Oui, si compatible |
 
 > [!TIP]
 > Ces attributs sont visibles dans **Détails** dans Home Assistant et peuvent être utilisés dans les cartes Lovelace et les automatisations.
@@ -109,16 +111,18 @@ Cela garantit la compatibilité avec les automatisations, les templates et les c
 
 ## 🔘 Boutons
 
-| Entité | Description | Version |
-| --- | --- | --- |
-| `button.reinitialiser_defaut_alarme` | Réinitialise les défauts d’alarme (mouvement, ouverture, arrachement) | 2.0.7 |
-| `button.reinitialiser_defaut_liaison_radio` | Réinitialise les défauts de liaison radio | 2.0.7 |
-| `button.reinitialiser_defaut_piles` | Réinitialise les défauts de piles | 2.0.7 |
-| `button.refresh` | Force une actualisation manuelle | 2.0.13 |
-| `button.lire_la_date_et_l_heure_de_la_centrale` | Lit la date et l’heure de la centrale | 2.1.x |
-| `button.synchroniser_la_date_et_l_heure` | Synchronise la centrale avec l’heure locale de Home Assistant | 2.1.x |
-| `button.ouvrir_la_memoire` | Met la centrale en pause pendant 2 minutes pour faciliter sa maintenance. | 2.2.2 |
-| `button.fermer_la_memoire` | Permet de sortir la centrale du mode pause. | 2.2.2 |
+Les boutons **Ouverture de la mémoire** et **Fermeture de la mémoire** sont disponibles uniquement lorsque les identifiants Installateur sont configurés. Ils doivent être utilisés lorsque l’alarme est à l’arrêt.
+
+| Entité | Description | Version | Code installateur requis |
+| --- | --- | --- | :---: |
+| `button.reinitialiser_defaut_alarme` | Réinitialise les défauts d’alarme (mouvement, ouverture, arrachement) | 2.0.7 | Non |
+| `button.reinitialiser_defaut_liaison_radio` | Réinitialise les défauts de liaison radio | 2.0.7 | Non |
+| `button.reinitialiser_defaut_piles` | Réinitialise les défauts de piles | 2.0.7 | Non |
+| `button.refresh` | Force une actualisation manuelle | 2.0.13 | Non |
+| `button.lire_la_date_et_l_heure_de_la_centrale` | Lit la date et l’heure de la centrale | 2.1.x | Oui |
+| `button.synchroniser_la_date_et_l_heure` | Synchronise la centrale avec l’heure locale de Home Assistant | 2.1.x | Oui |
+| `button.ouvrir_la_memoire` | Met la centrale en pause pendant 2 minutes pour faciliter sa maintenance. | 2.2.2 | Oui |
+| `button.fermer_la_memoire` | Permet de sortir la centrale du mode pause. | 2.2.2 | Oui |
 
 ## 🔄 Intervalle de rafraîchissement dynamique
 
@@ -139,7 +143,11 @@ La valeur choisie est conservée après un rechargement de l’intégration ou u
 
 ## ⏸️ Pause / réactivation des éléments
 
-Lorsque les identifiants **Installateur** sont configurés, l’intégration peut créer un switch `(PAUSE)` pour les éléments compatibles.
+Lorsque les identifiants **Installateur** sont configurés, l’intégration peut créer un switch `(PAUSE)` pour les éléments compatibles. **Le code installateur est obligatoire pour utiliser ce commutateur**, mais pas pour lire le capteur binaire ou son attribut de pause. Le commutateur PAUSE n’est pas disponible pour la centrale.
+
+| Commande | Code installateur requis |
+| --- | :---: |
+| PAUSE / réactivation de chaque élément compatible | **Oui** |
 
 ➡️ [Documentation dédiée](Pause-et-maintenance-des-elements)
 
@@ -147,20 +155,20 @@ Lorsque les identifiants **Installateur** sont configurés, l’intégration peu
 
 Lorsque la centrale les expose et que le compte Installateur est configuré, l’intégration peut proposer :
 
-| Entité | Description | Paramètre Somfy |
-| --- | --- | --- |
-| `number.temporisation_d_entree` | Temporisation d’entrée, de 1 à 60 secondes | `tempoentree` |
-| `switch.ding_dong_sur_sirene_interieure` | DING DONG sur la sirène intérieure | `kiela` |
-| `switch.bip_sonore_sur_le_transmetteur` | Bip sonore sur le transmetteur | `bipontransmiter` |
-| `select.niveau_des_bips_sonores_des_sirenes` | Niveau des bips : Faible, Moyen ou Fort | `biplevel` |
-| `select.niveau_de_sonnerie_des_sirenes` | Niveau de sonnerie : Faible, Moyen ou Fort | `sirenlevel` |
+| Entité | Description | Paramètre Somfy | Code installateur requis |
+| --- | --- | --- | :---: |
+| `number.temporisation_d_entree` | Temporisation d’entrée, de 1 à 60 secondes | `tempoentree` | Oui |
+| `switch.ding_dong_sur_sirene_interieure` | DING DONG sur la sirène intérieure | `kiela` | Oui |
+| `switch.bip_sonore_sur_le_transmetteur` | Bip sonore sur le transmetteur | `bipontransmiter` | Oui |
+| `select.niveau_des_bips_sonores_des_sirenes` | Niveau des bips : Faible, Moyen ou Fort | `biplevel` | Oui |
+| `select.niveau_de_sonnerie_des_sirenes` | Niveau de sonnerie : Faible, Moyen ou Fort | `sirenlevel` | Oui |
 
 > [!IMPORTANT]
 > Les entités ne sont créées que si le paramètre correspondant est disponible sur votre centrale.
 
 ## 🕐 Date et heure de la centrale
 
-Deux actions permettent, selon la compatibilité de la centrale :
+Deux actions, **réservées aux installations disposant des identifiants Installateur**, permettent, selon la compatibilité de la centrale :
 
 - de lire la date et l’heure réellement enregistrées ;
 - de les synchroniser avec la date et l’heure locales de Home Assistant.
