@@ -16,6 +16,10 @@ L’intégration prend en charge plusieurs générations de centrales **Somfy Pr
 > [!NOTE]
 > L’absence d’un modèle dans ce tableau ne signifie pas qu’il est incompatible. Cela signifie simplement qu’aucun retour suffisamment précis n’a encore été ajouté.
 
+**PAUSE des éléments :** la coche verte confirme notamment sa validation sur **Protexial 2013 (`v10_15`)**. Cette commande nécessite les identifiants **Installateur** configurés dans l’intégration ; la simple consultation des capteurs binaires ne les nécessite pas. La centrale elle-même ne possède pas de commutateur PAUSE individuel.
+
+➡️ [Pause et maintenance des éléments](Pause-et-maintenance-des-elements)
+
 ## 🌍 Langues de l'interface web Somfy
 
 Depuis la version `2.2.1`, l'intégration détecte automatiquement la langue de l'interface web utilisée par la centrale.
