@@ -2,13 +2,17 @@ La mise en pause permet de désactiver temporairement certains éléments compat
 
 ## Prérequis
 
-Les identifiants **Installateur** doivent être renseignés dans la configuration de l’intégration.
+Les identifiants **Installateur** (nom d’utilisateur et code / mot de passe installateur) doivent être renseignés dans la configuration de l’intégration pour disposer des commutateurs **PAUSE** et des boutons **Ouverture / Fermeture de la mémoire**. Sans ces identifiants, ces commandes ne sont pas créées.
+
+**La lecture des capteurs binaires et de leur attribut de pause reste disponible sans code installateur.**
 
 Le pilotage normal de l’alarme continue d’utiliser le compte **Utilisateur**. Le compte Installateur n’est utilisé que lorsque la fonction concernée l’exige.
 
 ## Fonctionnement dans Home Assistant
 
-Pour chaque élément compatible, l’intégration crée un switch `(PAUSE)` dans la catégorie **Diagnostic** de l’appareil.
+Pour chaque élément compatible, l’intégration crée un switch `(PAUSE)` dans la catégorie **Diagnostic** de l’appareil, **uniquement si les identifiants Installateur sont configurés**. Le commutateur sert à modifier l’état de pause ; la lecture de cet état dans le capteur binaire ne nécessite pas ces identifiants.
+
+**La centrale / le transmetteur ne dispose pas de commutateur PAUSE individuel.**
 
 - **ON** → élément actif
 - **OFF** → élément en pause
@@ -20,7 +24,7 @@ Lors d’une mise en pause ou d’une réactivation, l’intégration utilise te
 
 ## Ouverture et fermeture de la mémoire de la centrale
 
-Depuis la version **2.2.2**, deux nouveaux boutons permettent de gérer la mise en pause de la centrale :
+Depuis la version **2.2.2**, deux nouveaux boutons, **disponibles uniquement lorsque les identifiants Installateur sont configurés**, permettent de gérer la mise en pause de la centrale :
 
 - **Ouverture de la mémoire** : met la centrale en pause pendant **2 minutes**, afin de faciliter les opérations de maintenance, notamment le remplacement des piles.
 - **Fermeture de la mémoire** : permet de sortir la centrale du mode pause sans attendre la fin des 2 minutes.
@@ -34,6 +38,8 @@ Depuis la version **2.2.2**, deux nouveaux boutons permettent de gérer la mise 
 - La gestion de la mémoire de la centrale est distincte des commutateurs PAUSE des éléments compatibles.
 
 ## Compatibilité
+
+La fonction **PAUSE des éléments** a notamment été validée sur **Protexial 2013 (`v10_15`)** : ✅. Voir également la page [Compatibilité des centrales](Compatibilite-des-centrales).
 
 Les pages utilisées par Somfy peuvent varier selon les générations de centrales. L’intégration prévoit plusieurs chemins de secours pour améliorer la compatibilité.
 
