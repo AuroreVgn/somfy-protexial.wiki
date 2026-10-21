@@ -7,8 +7,8 @@ L’intégration prend en charge plusieurs générations de centrales **Somfy Pr
 | Protexial IO | `2013 (v10_13)` | ✅ | ✅ |
 | Protexiom 5000 | `2013 (v10_3)` | ✅ | — |
 | Protexial | `2013 (v10_13)` | ✅ | — |
-| Protexial | `2013 (v10_14)` | ✅ | — |
-| Protexial | `2013 (v10_15)` | ✅ | — |
+| Protexial | `2013 (v10_14)` | ✅ | ✅ |
+| Protexial | `2013 (v10_15)` | ✅ | ✅ |
 | Protexial | `2010 (v7_9)` | ✅ | — |
 | Protexial | `2010 (v8_1)` | ✅ | — |
 | Protexial | `2008` | ✅ | — |
