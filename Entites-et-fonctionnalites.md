@@ -74,7 +74,7 @@ Selon le type d’élément, les attributs peuvent indiquer :
 | `binary_sensor.do_gar_xxx` | Porte de garage | batterie, liaison, erreur, arrachement, ouverture, pause | 2.0.0 |
 | `binary_sensor.dm_image_mvt_xxx` | Mouvement avec prise d’images | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
 | `binary_sensor.dm_mvt_xxx` | Détecteur de mouvement | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
-| `binary_sensor.tr_tel_xxx` | Centrale / transmetteur | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
+| `binary_sensor.tr_tel_xxx` | Centrale / transmetteur | batterie, liaison, erreur, arrachement | 2.0.0 |
 | `binary_sensor.clavier_clv_xxx` | Clavier | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
 | `binary_sensor.cl_lcd_clv_xxx` | Clavier LCD | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
 | `binary_sensor.sir_ext_xxx` | Sirène extérieure | batterie, liaison, erreur, arrachement, pause | 2.0.0 |
@@ -117,6 +117,8 @@ Cela garantit la compatibilité avec les automatisations, les templates et les c
 | `button.refresh` | Force une actualisation manuelle | 2.0.13 |
 | `button.lire_la_date_et_l_heure_de_la_centrale` | Lit la date et l’heure de la centrale | 2.1.x |
 | `button.synchroniser_la_date_et_l_heure` | Synchronise la centrale avec l’heure locale de Home Assistant | 2.1.x |
+| `button.ouvrir_la_memoire` | Met la centrale en pause pendant 2 minutes pour faciliter sa maintenance. | 2.2.2 |
+| `button.fermer_la_memoire` | Permet de sortir la centrale du mode pause. | 2.2.2 |
 
 ## 🔄 Intervalle de rafraîchissement dynamique
 
