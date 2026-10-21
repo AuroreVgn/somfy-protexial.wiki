@@ -18,6 +18,21 @@ Lors d’une mise en pause ou d’une réactivation, l’intégration utilise te
 > [!IMPORTANT]
 > La centrale Somfy n’accepte qu’une seule session simultanée. Évitez d’utiliser en parallèle l’interface web de la centrale pendant une opération réalisée par l’intégration.
 
+## Ouverture et fermeture de la mémoire de la centrale
+
+Depuis la version **2.2.2**, deux nouveaux boutons permettent de gérer la mise en pause de la centrale :
+
+- **Ouverture de la mémoire** : met la centrale en pause pendant **2 minutes**, afin de faciliter les opérations de maintenance, notamment le remplacement des piles.
+- **Fermeture de la mémoire** : permet de sortir la centrale du mode pause sans attendre la fin des 2 minutes.
+
+**Ajout de nouveaux éléments :** l'ouverture de la mémoire permet également, au niveau de la centrale Somfy, d'ajouter de nouveaux éléments au système d'alarme. **Cette fonctionnalité d'ajout d'éléments n'est volontairement pas implémentée dans l'intégration Home Assistant, car elle a été jugée non pertinente.**
+
+**Important :**
+- Ces commandes doivent être utilisées lorsque l'alarme est à l'arrêt.
+- Aucun état ouvert/fermé de la mémoire n'est disponible dans Home Assistant.
+- Les boutons exécutent une commande ponctuelle et ne représentent pas l'état actuel de la centrale.
+- La gestion de la mémoire de la centrale est distincte des commutateurs PAUSE des éléments compatibles.
+
 ## Compatibilité
 
 Les pages utilisées par Somfy peuvent varier selon les générations de centrales. L’intégration prévoit plusieurs chemins de secours pour améliorer la compatibilité.
