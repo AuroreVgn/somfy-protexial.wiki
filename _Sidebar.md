@@ -19,7 +19,7 @@
 
 - [Optimisation de la durée de vie des piles](Optimisation-duree-de-vie-des-piles)
 - [Mode débug](Mode-debug)
-- [Télécharger une version précise](Telecharger-une-version-precise-de-integration)
+- [Télécharger une version précise](Télécharger-une-version-précise-de-intégration)
 - [FAQ & dépannage](FAQ-et-depannage)
 
 ### Guides
