@@ -32,7 +32,7 @@ Si cette intégration vous permet de continuer à utiliser votre centrale Somfy 
 | 🚀 Bien démarrer | 🏠 Utiliser Home Assistant | 🧰 Maintenance & dépannage |
 | --- | --- | --- |
 | [Installation et configuration](https://github.com/AuroreVgn/somfy-protexial#installation) | [Détection d’intrusions](Detection-intrusions) | [Mode débug](Mode-debug) |
-| [Compatibilité des centrales](Compatibilite-des-centrales) | [Dashboard](Dashboard) | [Installer une version précise](Télécharger-une-version-précise-de-intégration) |
+| [Compatibilité des centrales](Compatibilite-des-centrales) | [Dashboard](Dashboard) | [Installer une version précise](Télécharger-une-version-précise-de-l-intégration) |
 | [Entités disponibles](Entites-et-fonctionnalites) | [Couplage avec d’autres systèmes](Couplage-avec-autres-systemes) | [FAQ & dépannage](FAQ-et-depannage) |
 
 ---
