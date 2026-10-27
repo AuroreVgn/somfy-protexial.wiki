@@ -7,7 +7,9 @@ La centrale peut être sollicitée régulièrement par l’intégration. Cette p
 L’alimentation secteur ne sert que pour l’alimentation du module Ethernet et le test de coupure secteur, pas pour alimenter la centrale.
 
 ## Modifications matérielles 
-Proposé par [hexa7](https://forum.hacf.fr/u/hexa7) sur HACF [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/188) et [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/191)
+* Proposé par [hexa7](https://forum.hacf.fr/u/hexa7) sur HACF [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/188) et [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/191)
+
+* Autre proposition par [csercl](https://forum.hacf.fr/u/csercl/summary) sur HACF [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/366) et [là](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/369) validé par [Rom1G21](https://forum.hacf.fr/u/rom1g21/summary) [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/370)
 
 ## Modifications logicielles
 
@@ -110,7 +112,7 @@ Le seul inconvénient de cette solution est qu'on n'a pas l'état des piles et a
 Il est tout à fait possible de remplacer le déclenchement hebdomadaire par un bouton d'activation / désactivation ou de la séparer en deux pour avoir une activation et une désactivation.
 
 ### Avec un intervalle de rafraîchissement variable
-L’intervalle de rafraîchissement est également disponible sous la forme d’une entité `number`. Sa valeur peut être modifiée directement depuis l’interface ou par une automatisation afin d’adapter dynamiquement la fréquence d’interrogation de la centrale pour limiter sa consommation de piles .
+L’intervalle de rafraîchissement est également disponible sous la forme d’une entité `number`. Sa valeur peut être modifiée directement depuis l’interface ou par une automatisation afin d’adapter dynamiquement la fréquence d’interrogation de la centrale pour limiter sa consommation de piles.
 La valeur définie lors de la configuration de l’intégration est utilisée comme valeur initiale. Toute modification effectuée ensuite via l’entité est conservée après un rechargement de l’intégration ou un redémarrage de Home Assistant.
 
 À l’instar de la valeur configurée lors de mise en place de l'intégration, elle peut être comprise entre 0 et 86 400 secondes (24 h).
@@ -147,6 +149,8 @@ actions:
         data:
           value: 3600
 ```
+
+Autre idée suggérée par [dubido38](https://forum.hacf.fr/u/dubido38/summary) [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/368).
 
 ### Sans rafraîchissement
 - pour **activer l'alarme** : je clique sur un bouton, l'alarme est activée, un rafraîchissement manuel est fait, l'alarme est vue comme armée.
