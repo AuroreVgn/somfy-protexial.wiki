@@ -2,6 +2,10 @@
 
 Certaines vielles centrales capricieuses (ie. les versions 600/2008) devient parfois indisponibles malgré plusieurs mécanismes de protection mis en place.
 
+Cette automatisation ne redémarre pas la carte IP Somfy. Elle recharge uniquement l'intégration Home Assistant, ce qui recrée son client et relance l'initialisation.
+
+Si la carte IP est réellement bloquée, ce rechargement peut échouer. L'automatisation pourra alors réessayer après un nouveau délai de 5 minutes, à condition que l'entité ait quitté puis retrouvé l'état unavailable.
+
 ```yaml
 alias: "Somfy - Rechargement automatique si indisponible"
 description: >-
