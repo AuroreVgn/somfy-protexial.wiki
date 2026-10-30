@@ -21,6 +21,7 @@
 - [Mode débug](Mode-debug)
 - [Installer une version précise](Télécharger-une-version-précise-de-l'intégration)
 - [FAQ & dépannage](FAQ-et-depannage)
+- [Péle‐mèle d'automatisations utiles](Péle‐mèle-d'automatisations-utiles)
 
 ### Guides
 
