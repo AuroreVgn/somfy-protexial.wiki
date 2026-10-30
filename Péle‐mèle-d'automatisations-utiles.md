@@ -1,6 +1,6 @@
 ## Rechargement automatique si l'intégration (et donc l'alarme) devient indisponible
 
-Certaines vielles centrales capricieuses devient parfois indisponibles malgré plusieurs mécanismes de protection mis en place.
+Certaines vielles centrales capricieuses (ie. les versions 600/2008) devient parfois indisponibles malgré plusieurs mécanismes de protection mis en place.
 
 ```yaml
 alias: "Somfy - Rechargement automatique si indisponible"
@@ -22,3 +22,31 @@ actions:
 mode: single
 ```
 
+## Changement d'heure
+
+Certaines vielles centrales capricieuses (ie. les versions 600/2008) ne semblent pas forcément changer d'heure toute seule. Cette automatisation nécessite d'avoir renseigné le code `Installateur` dans les paramètres de l'intégration.
+
+```yaml
+alias: Resynchroniser l'heure de l'alarme Somfy après le changement d'heure
+description: >-
+  Appuie sur le bouton de synchronisation de l'alarme Somfy à 04:00, le dernier dimanche de mars et d'octobre.
+triggers:
+  - trigger: time
+    at: "04:00:00"
+    weekday:
+      - sun
+conditions:
+  - condition: template
+    value_template: >
+      {{
+        now().month in [3, 10]
+        and now().day >= 25
+      }}
+
+actions:
+  - action: button.press
+    target:
+      entity_id: button.synchroniser_la_date_et_l_heure_somfy_alarme
+
+mode: single
+```
