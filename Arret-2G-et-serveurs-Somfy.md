@@ -5,7 +5,8 @@ Cette page regroupe les impacts identifiés pour les centrales Somfy Protexial /
 
 ## 📡 Arrêt de la 2G
 
-Un projet d’arrêt national de la 2G est en cours. Les alarmes Protexiom / Protexial équipées d’un module GSM reposent sur la 2G/GPRS pour leurs communications mobiles. Le module GPRS des Protexiom (Firmware: 2013 (v10_14)) est le `Telit GL865-DUAL`.
+Un projet d’arrêt national de la 2G est en cours.
+Les alarmes Protexiom / Protexial équipées d’un module GSM reposent sur la 2G/GPRS pour leurs communications mobiles. Le module GPRS des Protexiom (`Firmware: 2013 (v10_14)`) est le `Telit GL865-DUAL`.
 
 La disparition de la 2G affecte notamment l’envoi des SMS d’alerte de la centrale, qu’il s’agisse d’un défaut matériel ou d’une alerte d’intrusion.
 
@@ -53,6 +54,9 @@ data:
   priority: high
   channel: alarm_stream
 ```
+
+> [!NOTE]
+> Testé sur Pixel9Pro. Des variations existent pour les autres marques (Samsung, ...)
 
 > [!TIP]
 > Un exemple complet utilisant ces notifications est disponible dans **[Détection d’intrusions](Detection-intrusions)**.
