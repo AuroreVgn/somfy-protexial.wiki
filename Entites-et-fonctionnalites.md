@@ -1,3 +1,7 @@
+> [!TIP]
+> Les noms des entités peuvent varier d'une installation à l'autre. 
+
+
 Cette page donne une vue d’ensemble des principales entités exposées par l’intégration. Les identifiants exacts peuvent varier selon le nom attribué aux appareils dans Home Assistant.
 
 ## 🚨 Alarme et pilotage
