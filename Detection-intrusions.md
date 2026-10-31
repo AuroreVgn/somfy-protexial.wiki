@@ -11,6 +11,9 @@ Lorsque **l'alarme est armée** en `mode Absence` ou en `mode Présence` ou en `
 Si ces conditions ci-dessus sont réunies alors on est dans le cas d'une intrusion et il faut émettre une notification, voire une [alerte critique](Arret-2G-et-serveurs-Somfy#notifications--alertes-critiques-via-home-assistant).
 
 ## Automatisation (exemple)
+> [!TIP]
+> Tous les identifiants d'entités doivent être remplacés par les vôtres.
+
 ### Détection de mouvement
 ```yaml
 alias: Mouvement détecté
@@ -157,10 +160,6 @@ actions:
         enabled: true
 mode: single
 ```
-
-> [!NOTE]
-> Les identifiants d’entités et de périphériques des exemples sont à adapter à votre installation.
-
 ---
 
 📵 [Notifications critiques et arrêt de la 2G](Arret-2G-et-serveurs-Somfy#-notifications--alertes-critiques-via-home-assistant) · ⬅️ [Accueil](Home)
