@@ -37,9 +37,9 @@ Vérifiez d’abord le comportement avec la carte native Home Assistant
 
 Selon la configuration :
 
-- aucun code configuré → aucun code demandé ;
-- code + option « code requis pour l’armement » → code demandé à l’armement et au désarmement ;
-- code sans cette option → code demandé uniquement au désarmement.
+- aucun code configuré → aucun code demandé
+- code + option « code requis pour l’armement » → code demandé à l’armement et au désarmement
+- code sans cette option → code demandé uniquement au désarmement
 
 Si cela fonctionne avec la carte native mais pas avec une carte custom, le problème vient probablement de la carte Lovelace et non de l’intégration.
 
@@ -47,7 +47,7 @@ Si cela fonctionne avec la carte native mais pas avec une carte custom, le probl
 
 ## Puis-je continuer à utiliser l’application Somfy ?
 
-Cela dépend du mode d’accès utilisé et de la disponibilité des services historiques Somfy. L’intégration Home Assistant, elle, communique localement avec la centrale.
+Cela dépend du mode d’accès utilisé et de la disponibilité des services historiques Somfy qui doivent être arrêtés en mars 2027. L’intégration Home Assistant, elle, communique localement avec la centrale.
 
 ➡️ [Arrêt de la 2G et des serveurs alarmsomfy.eu](Arret-2G-et-serveurs-Somfy)
 
