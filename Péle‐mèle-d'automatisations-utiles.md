@@ -1,12 +1,10 @@
 ## Rechargement automatique si l'intégration (et donc l'alarme) devient indisponible
-
-Certaines vielles centrales (ie. les versions 600/2008) devient parfois indisponibles malgré plusieurs mécanismes de protection mis en place.
+Certaines centrales (ie. les versions 600/2008) deviennent parfois indisponibles malgré plusieurs mécanismes de protection mis en place.
 
 ```yaml
 alias: "Somfy - Rechargement automatique si indisponible"
 description: >-
-  Recharge l'intégration Somfy Protexial si l'alarme
-  reste indisponible pendant 5 minutes.
+  Recharge l'intégration Somfy Protexial si l'alarme reste indisponible pendant 5 minutes.
 triggers:
   - trigger: state
     entity_id: alarm_control_panel.alarme
@@ -17,7 +15,7 @@ triggers:
 actions:
   - action: homeassistant.reload_config_entry
     target:
-      entity_id: alarm_control_panel.alarme
+      entity_id: ABCDEFGHIJKLMNOPQRSTUVWXYZ
 
 mode: single
 ```
@@ -27,9 +25,63 @@ mode: single
 >
 > Si la carte IP est réellement bloquée, ce rechargement peut échouer. L'automatisation pourra alors réessayer après un nouveau délai de 5 minutes, à condition que l'entité ait quitté puis retrouvé l'état unavailable.
 
-## Changement d'heure
+## Arrêt / relance de l'intégration automatiquement lors d'un (re)démarrage de Home Assistant
+Certaines centrales (ie. les versions 600/2008) conservent la session HTTP ouverte lors de l'arrêt de Home Assistant impliquant l'indisponibilité de l'intégration. 
+Merci à [@csercl](https://forum.hacf.fr/u/csercl/summary) pour le partage.
 
-Certaines vielles centrales ne semblent pas forcément changer d'heure toute seule.
+> [!TIP]
+> Nécessite l'installation de [Spook](https://spook.boo/) ([GitHub](https://github.com/frenck/spook)).
+
+```yaml
+alias: Système - Gestion cycle de vie Alarme Somfy
+description: >-
+  Active l'intégration Somfy au démarrage de Home Assistant avec attente dynamique et la désactive à l'extinction.
+triggers:
+  - trigger: homeassistant
+    event: start
+    id: demarrage_ha
+  - trigger: homeassistant
+    event: shutdown
+    id: arret_ha
+actions:
+  - choose:
+      - conditions:
+          - condition: trigger
+            id: demarrage_ha
+        sequence:
+          - action: homeassistant.enable_config_entry
+            data:
+              config_entry_id: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+          - wait_for_trigger:
+              - trigger: template
+                value_template: >-
+                  {{ states('alarm_control_panel.alarme_somfy_alarme') not in
+                  ['unavailable', 'unknown'] }}
+            timeout:
+              seconds: 30
+            continue_on_timeout: true
+          - if:
+              - condition: template
+                value_template: '{{ not wait.completed }}'
+            then:
+              - action: script.spt_envoi_notifications
+                metadata: {}
+                data:
+                  titre: Alerte
+                  message: L'alarme Somfy n'a pas redémarré
+                  destinataire: tous
+      - conditions:
+          - condition: trigger
+            id: arret_ha
+        sequence:
+          - action: homeassistant.disable_config_entry
+            data:
+              config_entry_id: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+mode: single
+```
+
+## Changement d'heure
+Certaines centrales ne semblent pas forcément changer d'heure toutes seules. Merci à [@csercl](https://forum.hacf.fr/u/csercl/summary) pour le partage.
 
 ```yaml
 alias: Resynchroniser l'heure de l'alarme Somfy après le changement d'heure
