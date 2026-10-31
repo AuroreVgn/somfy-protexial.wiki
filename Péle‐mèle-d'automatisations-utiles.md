@@ -1,3 +1,6 @@
+> [!TIP]
+> Tous les identifiants d'entités doivent être remplacés par les vôtres.
+
 ## Rechargement automatique si l'intégration (et donc l'alarme) devient indisponible
 Certaines centrales (ie. les versions 600/2008) deviennent parfois indisponibles malgré plusieurs mécanismes de protection mis en place.
 
@@ -29,7 +32,7 @@ mode: single
 Certaines centrales (ie. les versions 600/2008) conservent la session HTTP ouverte lors de l'arrêt de Home Assistant impliquant l'indisponibilité de l'intégration. 
 Merci à [@csercl](https://forum.hacf.fr/u/csercl/summary) pour le partage.
 
-> [!TIP]
+> [!NOTE]
 > Nécessite l'installation de [Spook](https://spook.boo/) ([GitHub](https://github.com/frenck/spook)).
 
 ```yaml
