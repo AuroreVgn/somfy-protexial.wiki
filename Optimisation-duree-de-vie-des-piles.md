@@ -14,7 +14,7 @@ L’alimentation secteur ne sert que pour l’alimentation du module Ethernet et
 ## Modifications logicielles
 
 ### Avec un intervalle de rafraîchissement court (60 secondes par exemple)
-Mentionnée par Emma dans ce [post sur HACF](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/186)). Elle est basée sur [Spook](https://spook.boo/) ([GitHub](https://github.com/frenck/spook)) et permet de faire plusieurs automatisations qui permettent de désactiver (_= pas d'actualisation de l'état, pas de consommation de piles_) et activer l'intégration (_= actualisation de l'état_) à loisir.
+Mentionnée par Emma dans ce ([post sur HACF](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/186)). Elle est basée sur [Spook](https://spook.boo/) ([GitHub](https://github.com/frenck/spook)) et permet de faire plusieurs automatisations qui permettent de désactiver (_= pas d'actualisation de l'état, pas de consommation de piles_) et activer l'intégration (_= actualisation de l'état_) à loisir.
 
 -  pour **activer l'alarme** : je clique sur un bouton, Spook active l'intégration `Somfy Protexial`, on attend 30 sec, l'alarme est armée en mode absence, on attend à nouveau 30 sec et une notif de contrôle, avec l'état de l'alarme, est envoyée sur mon téléphone.
 - pour **désactiver l'alarme** : je clique sur un bouton, l'alarme est désarmée, on attend 30 sec, Spook désactive l'intégration `Somfy Protexial`, on attend à nouveau 30 sec et une notif de contrôle est envoyée sur mon téléphone.
