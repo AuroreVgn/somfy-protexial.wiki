@@ -1,5 +1,4 @@
-> [!NOTE]
-> Cette procédure est utile pour tester une version particulière ou revenir temporairement à une version antérieure lors d’un diagnostic.
+Cette procédure est utile pour tester une version particulière ou revenir temporairement à une version antérieure lors d’un diagnostic.
 
 > [!TIP]
 > Après un retour vers une ancienne version, vérifiez les journaux Home Assistant et la compatibilité de votre configuration avec cette version.
