@@ -88,7 +88,7 @@ Possible mais complexe ; nécessite la mise en place d'une infrastructure dédi�
 Il faut à minima : 
 * la mise en place port mirroring pour capturer le trafic de l'alarme puis analyser ce trafic via Wireshark (pour récupérer certaines informations)
 * un équipement pouvant faire serveur DNS, DHCP, FTP et web
-Éventuellement, la mise en place de VLANs
+* éventuellement, la mise en place de VLANs
 
 > [!WARNING]
 > Cette approche demande de **très bonnes connaissances réseau et système**. Elle n’est pas nécessaire au fonctionnement normal de l’intégration Home Assistant.
