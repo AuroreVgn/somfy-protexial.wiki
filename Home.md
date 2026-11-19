@@ -8,7 +8,7 @@ Ce Wiki regroupe les guides, exemples d’automatisations, solutions techniques 
 [![HACS](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=flat-square)](https://github.com/AuroreVgn/somfy-protexial)
 
 > [!NOTE]
-> Ce Wiki est principalement rédigé en français. Les traductions et contributions sont les bienvenues.
+> Ce Wiki est rédigé en français. Les traductions et contributions sont les bienvenues.
 
 ---
 
@@ -43,16 +43,12 @@ Si cette intégration vous permet de continuer à utiliser votre centrale Somfy 
 
 #### 📵 Anticiper la fin de la 2G et des services Somfy
 
-L’un des objectifs principaux du projet est de permettre aux centrales Protexial et Protexiom de continuer à rendre service malgré l’évolution de l’écosystème Somfy.
-
 ➡️ **[Arrêt de la 2G et des serveurs alarmsomfy.eu — étude d’impact et solutions](Arret-2G-et-serveurs-Somfy)**
 
 Vous y trouverez notamment :
 
-- l’impact de l’arrêt de la 2G sur les SMS
-- le remplacement des alertes par des notifications Home Assistant
-- les notifications critiques iOS et Android
-- l’impact d’un arrêt des serveurs Somfy
+- l’impact de l’arrêt de la 2G sur les SMS (fin 2026 en France hexagonale) avec leur remplacement par des notifications ou alertes critiques dans Home Assistant
+- l’impact d’un arrêt des serveurs Somfy (fin mars 2027)
 
 #### 🔋 Préserver les piles de la centrale
 
@@ -60,9 +56,9 @@ Vous y trouverez notamment :
 
 Trois approches y sont détaillées :
 
-1. activation/désactivation de l’intégration ;
-2. **intervalle de rafraîchissement dynamique** ;
-3. fonctionnement sans rafraîchissement automatique avec synchronisations manuelles.
+1. activation/désactivation de l’intégration
+2. **intervalle de rafraîchissement dynamique**
+3. fonctionnement sans rafraîchissement automatique avec synchronisations manuelles
 
 ---
 
