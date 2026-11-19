@@ -185,4 +185,4 @@ Depuis la version 2.2.0, un sensor expose les événements récents de la centra
 
 ---
 
-🎨 [Dashboard](Dashboard) · 🔋 [Optimisation des piles](Optimisation-duree-de-vie-des-piles) · ⬅️ [Accueil](Home)
+⬅️ [Retour à l’accueil](Home)
