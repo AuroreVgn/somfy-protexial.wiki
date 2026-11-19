@@ -33,5 +33,4 @@ Reproduisez ensuite le problème afin que les lignes correspondantes apparaissen
 Une fois le problème identifié, pensez à retirer ou désactiver les logs très détaillés afin d’éviter de remplir inutilement le journal.
 
 ---
-
-❓ [FAQ & dépannage](FAQ-et-depannage) · 🐛 [Issues GitHub](https://github.com/AuroreVgn/somfy-protexial/issues) · ⬅️ [Accueil](Home)
+⬅️ [Accueil](Home)
