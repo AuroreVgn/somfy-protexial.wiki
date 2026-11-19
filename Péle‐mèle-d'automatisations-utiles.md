@@ -113,3 +113,7 @@ mode: single
 
 > [!WARNING]
 > Cette automatisation nécessite d'avoir renseigné le code `Installateur` dans les paramètres de l'intégration.
+
+---
+
+⬅️ [Retour à l’accueil](Home)
