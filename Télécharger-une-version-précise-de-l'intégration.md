@@ -35,5 +35,4 @@ Cette procédure est utile pour tester une version particulière ou revenir temp
 
 
 ---
-
-🐛 [Mode débug](Mode-debug) · ❓ [FAQ & dépannage](FAQ-et-depannage) · ⬅️ [Accueil](Home)
+⬅️ [Accueil](Home)
