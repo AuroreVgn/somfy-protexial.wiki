@@ -72,7 +72,7 @@ mode: restart
 ```
 
 ```yaml
-alias: Notif - Bureau - Remplacement piles centrale - Fin
+alias: Remplacement piles centrale - Fin
 description: ''
 triggers:
   - trigger: state
