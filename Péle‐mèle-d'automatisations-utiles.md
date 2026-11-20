@@ -1,6 +1,105 @@
 > [!TIP]
 > Tous les identifiants d'entités doivent être remplacés par les vôtres.
 
+## Remplacement des piles de la centrale
+Afin d'éviter tout risque de plantage de la centrale, voici deux automatisations qui permettent d'opérer sereine le remplacement des piles de la centrale.
+Il faut avoir au préalable crée une entée (helper) 'Interrupteur' ('Toogle').
+
+```yaml
+alias: Remplacement piles centrale - Début
+description: Ouverture mémoire avec confirmation du bip
+triggers:
+  - trigger: state
+    entity_id: input_boolean.somfy_remplacement_piles_centrale
+    to: 'on'
+conditions: []
+actions:
+  - repeat:
+      sequence:
+        - action: button.press
+          target:
+            entity_id: button.somfy_ouvrir_memoire
+        - delay: '00:00:30'
+          enabled: true
+        - action: notify.mobile_app_tel
+          data:
+            title: 🔧 Alarme - Remplacement piles centrale
+            message: >-
+              La centrale doit avoir émis un bip. Confirme si tu l'as entendu,
+              sinon réessaie. Ne retire pas les piles sans confirmation.
+            data:
+              tag: somfy_maintenance
+              actions:
+                - action: SOMFY_BIP_CONFIRME
+                  title: ✅ Confirmer le bip
+                - action: SOMFY_BIP_REESSAYER
+                  title: 🔄 Réessayer
+        - wait_for_trigger:
+            - trigger: event
+              event_type: mobile_app_notification_action
+              event_data:
+                action: SOMFY_BIP_CONFIRME
+            - trigger: event
+              event_type: mobile_app_notification_action
+              event_data:
+                action: SOMFY_BIP_REESSAYER
+          timeout:
+            hours: 0
+            minutes: 5
+            seconds: 0
+            milliseconds: 0
+          continue_on_timeout: false
+      until:
+        - condition: template
+          value_template: |-
+            {{ wait.trigger is not none
+               and wait.trigger.event.data.action
+               == 'SOMFY_BIP_CONFIRME' }}
+  - action: homeassistant.disable_config_entry
+    data:
+      config_entry_id: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+    enabled: true
+  - action: notify.mobile_app_tel
+    data:
+      title: 🔧 Alarme - Remplacement piles centrale
+      message: |-
+        Bip confirmé. 
+        Intégration Somfy désactivée. 
+        Tu peux maintenant remplacer les piles. Tu as 5 minutes !
+        État de l'alarme : {{ states('alarm_control_panel.alarme') }}
+mode: restart
+
+```
+
+```yaml
+alias: Notif - Bureau - Remplacement piles centrale - Fin
+description: ''
+triggers:
+  - trigger: state
+    entity_id:
+      - input_boolean.somfy_remplacement_piles_centrale
+    to:
+      - 'off'
+conditions: []
+actions:
+  - action: homeassistant.enable_config_entry
+    data:
+      config_entry_id: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+    enabled: true
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 30
+      milliseconds: 0
+  - action: nnotify.mobile_app_tel
+    data:
+      title: 🔧 Alarme - Remplacement piles centrale - terminé
+      message: |-
+        Intégration Somfy activée. 
+        État de l'alarme : {{ states('alarm_control_panel.alarme') }}
+mode: restart
+```
+
 ## Rechargement automatique si l'intégration (et donc l'alarme) devient indisponible
 Certaines centrales (ie. les versions 600/2008) deviennent parfois indisponibles malgré plusieurs mécanismes de protection mis en place.
 
