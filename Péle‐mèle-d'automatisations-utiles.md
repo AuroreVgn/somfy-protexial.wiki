@@ -2,7 +2,7 @@
 > Tous les identifiants d'entités doivent être remplacés par les vôtres.
 
 ## Remplacement des piles de la centrale
-Afin d'éviter tout risque de plantage de la centrale, voici deux automatisations qui permettent d'opérer sereine le remplacement des piles de la centrale.
+Afin d'éviter tout risque de plantage de la centrale, voici deux automatisations qui permettent d'opérer sereinement le remplacement des piles de la centrale.
 Il faut avoir au préalable créé une entée (helper) 'Interrupteur' ('Toogle') et installé [Spook](https://spook.boo/) ([GitHub](https://github.com/frenck/spook)).
 
 ```yaml
