@@ -125,7 +125,7 @@ Les boutons **Ouverture de la mémoire** et **Fermeture de la mémoire** sont di
 | `button.refresh` | Force une actualisation manuelle | 2.0.13 | Non |
 | `button.lire_la_date_et_l_heure_de_la_centrale` | Lit la date et l’heure de la centrale | 2.1.x | Oui |
 | `button.synchroniser_la_date_et_l_heure` | Synchronise la centrale avec l’heure locale de Home Assistant | 2.1.x | Oui |
-| `button.ouvrir_la_memoire` | Met la centrale en pause pendant 2 minutes pour faciliter sa maintenance. Voir les automatisations dédiées [ici](https://github.com/AuroreVgn/somfy-protexial/wiki/P%C3%A9le%E2%80%90m%C3%A8le-d'automatisations-utiles#remplacement-des-piles-de-la-centrale). | 2.2.2 | Oui |
+| `button.ouvrir_la_memoire` | Met la centrale en pause pendant 2 minutes pour faciliter sa maintenance. Si et seulement si l’action réussi la centrale émet un bip. Voir les automatisations dédiées [ici](https://github.com/AuroreVgn/somfy-protexial/wiki/P%C3%A9le%E2%80%90m%C3%A8le-d'automatisations-utiles#remplacement-des-piles-de-la-centrale). | 2.2.2 | Oui |
 | `button.fermer_la_memoire` | Permet de sortir la centrale du mode pause. | 2.2.2 | Oui |
 
 ## 🔄 Intervalle de rafraîchissement dynamique
