@@ -22,7 +22,13 @@ Une fréquence d’interrogation trop élevée peut solliciter fortement l’anc
 
 Évitez de choisir un intervalle inutilement court. Une fréquence variable permet d’interroger davantage la centrale lorsque l’alarme est armée et beaucoup moins lorsqu’elle est désarmée.
 
+De plus, une interrogation trop régulière augmente la consommation des piles. En effet, l'alimentation électrique 220V de la centrale ne sert qu'à vérifier la coupure de courant et alimenter le module réseau (carte IP).
 ➡️ [Optimisation de la durée de vie des piles](Optimisation-duree-de-vie-des-piles)
+
+## Ma centrale répond au `PING` mais l'intégration ne fonctionne plus et/ou je n'arrive plus à accéder à l'interface web
+
+La centrale est dans un état batard. Cela se produit soit de manière aléatoire soit [lors du changement des piles de la centrale](https://github.com/AuroreVgn/somfy-protexial/wiki/P%C3%A9le%E2%80%90m%C3%A8le-d'automatisations-utiles#remplacement-des-piles-de-la-centrale). La seule solution est alors de débrancher pendant quelques instants l'alimentation électrique de la carte IP (la seule pour ceux ayant une centrale sur piles). Pour sécuriser cette résolution, une prise connectée peut parfaitement faire l'affaire.
+
 
 ## Les switches `(PAUSE)` n’apparaissent pas
 
