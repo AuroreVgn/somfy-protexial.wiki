@@ -27,7 +27,9 @@ De plus, une interrogation trop régulière augmente la consommation des piles. 
 
 ## Ma centrale répond au `PING` mais l'intégration ne fonctionne plus et/ou je n'arrive plus à accéder à l'interface web
 
-La centrale est dans un état batard. Cela se produit soit de manière aléatoire soit [lors du changement des piles de la centrale](https://github.com/AuroreVgn/somfy-protexial/wiki/P%C3%A9le%E2%80%90m%C3%A8le-d'automatisations-utiles#remplacement-des-piles-de-la-centrale). La seule solution est alors de débrancher pendant quelques instants l'alimentation électrique de la carte IP (la seule pour ceux ayant une centrale sur piles). Pour sécuriser cette résolution, une prise connectée peut parfaitement faire l'affaire.
+La centrale est dans un état batard. Cela se produit soit de manière aléatoire soit [lors du changement des piles de la centrale](https://github.com/AuroreVgn/somfy-protexial/wiki/P%C3%A9le%E2%80%90m%C3%A8le-d'automatisations-utiles#remplacement-des-piles-de-la-centrale).
+
+La seule solution est alors de débrancher pendant quelques instants l'alimentation électrique de la carte IP (la seule pour ceux ayant une centrale sur piles). Pour sécuriser cette résolution, une prise connectée peut parfaitement faire l'affaire.
 
 
 ## Les switches `(PAUSE)` n’apparaissent pas
