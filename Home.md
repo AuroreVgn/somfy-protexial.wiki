@@ -41,24 +41,18 @@ Si cette intégration vous permet de continuer à utiliser votre centrale Somfy 
 
 ### ⭐ Guides essentiels
 
+#### 🤖 Automatisations utiles 
+[Péle‐mèle d'automatisations utiles](Péle‐mèle-d'automatisations-utiles)
+
 #### 📵 Anticiper la fin de la 2G et des services Somfy
 
 ➡️ **[Arrêt de la 2G et des serveurs alarmsomfy.eu — étude d’impact et solutions](Arret-2G-et-serveurs-Somfy)**
 
-Vous y trouverez notamment :
-
-- l’impact de l’arrêt de la 2G sur les SMS (fin 2026 en France hexagonale) avec leur remplacement par des notifications ou alertes critiques dans Home Assistant
-- l’impact d’un arrêt des serveurs Somfy (fin mars 2027)
 
 #### 🔋 Préserver les piles de la centrale
 
 ➡️ **[Optimisation de la durée de vie des piles de la centrale](Optimisation-duree-de-vie-des-piles)**
 
-Trois approches y sont détaillées :
-
-1. activation/désactivation de l’intégration
-2. **intervalle de rafraîchissement dynamique**
-3. fonctionnement sans rafraîchissement automatique avec synchronisations manuelles
 
 ---
 
