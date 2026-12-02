@@ -6,11 +6,11 @@ Cette page donne une vue d’ensemble des principales entités exposées par l�
 
 ## 🚨 Alarme et pilotage
 
-| Entité | Description | Version | Code installateur requis |
-| --- | --- | --- | :---: |
-| `alarm_control_panel.alarme` | Modes `armed_away`, `armed_home`, `armed_night` et désarmement | 1.2.4 | Non |
-| `cover.volets` | Ouverture, fermeture et arrêt. Pas de contrôle de position | 1.2.4 | Non |
-| `light.lumieres` | Allumage / extinction. L’état est maintenu par l’intégration | 1.2.4 | Non |
+| Entité | Description  | Code installateur requis |
+| --- | --- | --- |
+| `alarm_control_panel.alarme` | Modes `armed_away`, `armed_home`, `armed_night` et désarmement | Non |
+| `cover.volets` | Ouverture, fermeture et arrêt. Pas de contrôle de position | Non |
+| `light.lumieres` | Allumage / extinction. L’état est maintenu par l’intégration |  Non |
 
 #### 🔐 Code d’armement et de désarmement
 
@@ -43,20 +43,20 @@ Exemples de comportement observés avec la carte Home Assistant native :
 
 ## 🩺 État global et diagnostics
 
-| Entité | Description | Version |
-| --- | --- | --- |
-| `binary_sensor.batterie` | État agrégé des batteries des éléments | 1.2.4 |
-| `binary_sensor.boitier` | État du boîtier | 1.2.4 |
-| `binary_sensor.communication_radio` | État de la communication radio | 1.2.4 |
-| `binary_sensor.communication_gsm` | État de la communication GSM | 1.2.4 |
-| `binary_sensor.mouvement_detecte` | Détection de mouvement | 1.2.4 |
-| `binary_sensor.porte_ou_fenetre` | État d’ouverture d’une porte ou fenêtre | 1.2.4 |
-| `binary_sensor.camera` | État de connexion de la caméra | 1.2.4 |
-| `sensor.signal_gsm_5` | Puissance du signal GSM sur 5 | 1.2.6 |
-| `sensor.operateur_gsma` | Opérateur GSM | 1.2.6 |
-| `sensor.alarme_derniere_sync` | Dernière synchronisation avec l’alarme | 2.0.7 |
-| `sensor.date_et_heure_de_la_centrale` | Dernière date et heure lues dans la centrale | 2.1.x |
-| `sensor.journal_des_evenements` | Dernier événement + 10 événements récents dans `events` | 2.2.0 |
+| Entité | Description |
+| --- | --- |
+| `binary_sensor.batterie` | État agrégé des batteries des éléments | 
+| `binary_sensor.boitier` | État du boîtier | 
+| `binary_sensor.communication_radio` | État de la communication radio |
+| `binary_sensor.communication_gsm` | État de la communication GSM |
+| `binary_sensor.mouvement_detecte` | Détection de mouvement |
+| `binary_sensor.porte_ou_fenetre` | État d’ouverture d’une porte ou fenêtre |
+| `binary_sensor.camera` | État de connexion de la caméra | 
+| `sensor.signal_gsm_5` | Puissance du signal GSM sur 5 |
+| `sensor.operateur_gsma` | Opérateur GSM |
+| `sensor.alarme_derniere_sync` | Dernière synchronisation avec l’alarme |
+| `sensor.date_et_heure_de_la_centrale` | Dernière date et heure lues dans la centrale |
+| `sensor.journal_des_evenements` | Dernier événement + 10 événements récents dans `events` |
 
 ## 🧩 Éléments individuels
 
@@ -73,22 +73,22 @@ Selon le type d’élément, les attributs peuvent indiquer :
 - 🚪 l’état d’ouverture
 - ⏸️ l’état de pause
 
-| Entité / modèle | Équipement | [Attributs](https://github.com/AuroreVgn/somfy-protexial/wiki/%C3%89l%C3%A9ments-d'alarme-compatibles#-informations-disponibles-par-%C3%A9quipement) | Version | Code installateur requis | PAUSE (code installateur requis) |
-| --- | --- | --- | --- | :---: | :---: |
-| `binary_sensor.do_ouvt_xxx` | Ouverture de porte | batterie, liaison, erreur, arrachement, ouverture, pause | 2.0.0 | Non | Oui, si compatible |
-| `binary_sensor.do_vitre_ouvt_xxx` | Fenêtre / bris de vitre | batterie, liaison, erreur, arrachement, ouverture, pause | 2.0.0 | Non | Oui, si compatible |
-| `binary_sensor.do_gar_xxx` | Porte de garage | batterie, liaison, erreur, arrachement, ouverture, pause | 2.0.0 | Non | Oui, si compatible |
-| `binary_sensor.dm_image_mvt_xxx` | Mouvement avec prise d’images | batterie, liaison, erreur, arrachement, pause | 2.0.0 | Non | Oui, si compatible |
-| `binary_sensor.dm_mvt_xxx` | Détecteur de mouvement | batterie, liaison, erreur, arrachement, pause | 2.0.0 | Non | Oui, si compatible |
-| `binary_sensor.tr_tel_xxx` | Centrale / transmetteur | batterie, liaison, erreur, arrachement | 2.0.0 | Non | Non disponible |
-| `binary_sensor.clavier_clv_xxx` | Clavier | batterie, liaison, erreur, arrachement, pause | 2.0.0 | Non | Oui, si compatible |
-| `binary_sensor.cl_lcd_clv_xxx` | Clavier LCD | batterie, liaison, erreur, arrachement, pause | 2.0.0 | Non | Oui, si compatible |
-| `binary_sensor.sir_ext_xxx` | Sirène extérieure | batterie, liaison, erreur, arrachement, pause | 2.0.0 | Non | Oui, si compatible |
-| `binary_sensor.sir_int_xxx` | Sirène intérieure | batterie, liaison, erreur, arrachement, pause | 2.0.0 | Non | Oui, si compatible |
-| `binary_sensor.d_fumee_fumee_xxx` | Détecteur de fumée | batterie, liaison, erreur, pause | 2.0.0 | Non | Oui, si compatible |
-| `binary_sensor.tc_multi_tlcmd_xxx` | Télécommande multicanaux | liaison, pause | 2.0.0 | Non | Oui, si compatible |
-| `binary_sensor.tc_4_tlcmd_xxx` | Télécommande alarme multizones | liaison, pause | 2.0.0 | Non | Oui, si compatible |
-| `binary_sensor.badge_bdg_axxx` | Badge | liaison, pause | 2.0.0 | Non | Oui, si compatible |
+| Entité / modèle | Équipement | [Attributs](https://github.com/AuroreVgn/somfy-protexial/wiki/%C3%89l%C3%A9ments-d'alarme-compatibles#-informations-disponibles-par-%C3%A9quipement) | Code installateur requis | PAUSE (code installateur requis) |
+| --- | --- | --- | --- | :---: |
+| `binary_sensor.do_ouvt_xxx` | Ouverture de porte | batterie, liaison, erreur, arrachement, ouverture, pause | Non | Oui, si compatible |
+| `binary_sensor.do_vitre_ouvt_xxx` | Fenêtre / bris de vitre | batterie, liaison, erreur, arrachement, ouverture, pause | Non | Oui, si compatible |
+| `binary_sensor.do_gar_xxx` | Porte de garage | batterie, liaison, erreur, arrachement, ouverture, pause | Non | Oui, si compatible |
+| `binary_sensor.dm_image_mvt_xxx` | Mouvement avec prise d’images | batterie, liaison, erreur, arrachement, pause | Non | Oui, si compatible |
+| `binary_sensor.dm_mvt_xxx` | Détecteur de mouvement | batterie, liaison, erreur, arrachement, pause | Non | Oui, si compatible |
+| `binary_sensor.tr_tel_xxx` | Centrale / transmetteur | batterie, liaison, erreur, arrachement | Non | Non disponible |
+| `binary_sensor.clavier_clv_xxx` | Clavier | batterie, liaison, erreur, arrachement, pause | Non | Oui, si compatible |
+| `binary_sensor.cl_lcd_clv_xxx` | Clavier LCD | batterie, liaison, erreur, arrachement, pause | Non | Oui, si compatible |
+| `binary_sensor.sir_ext_xxx` | Sirène extérieure | batterie, liaison, erreur, arrachement, pause | Non | Oui, si compatible |
+| `binary_sensor.sir_int_xxx` | Sirène intérieure | batterie, liaison, erreur, arrachement, pause | Non | Oui, si compatible |
+| `binary_sensor.d_fumee_fumee_xxx` | Détecteur de fumée | batterie, liaison, erreur, pause | Non | Oui, si compatible |
+| `binary_sensor.tc_multi_tlcmd_xxx` | Télécommande multicanaux | liaison, pause | Non | Oui, si compatible |
+| `binary_sensor.tc_4_tlcmd_xxx` | Télécommande alarme multizones | liaison, pause | Non | Oui, si compatible |
+| `binary_sensor.badge_bdg_axxx` | Badge | liaison, pause | Non | Oui, si compatible |
 
 > [!TIP]
 > Ces attributs sont visibles dans **Détails** dans Home Assistant et peuvent être utilisés dans les cartes Lovelace et les automatisations.
@@ -117,16 +117,16 @@ Cela garantit la compatibilité avec les automatisations, les templates et les c
 
 Les boutons **Ouverture de la mémoire** et **Fermeture de la mémoire** sont disponibles uniquement lorsque les identifiants Installateur sont configurés. Ils doivent être utilisés lorsque l’alarme est à l’arrêt.
 
-| Entité | Description | Version | Code installateur requis |
+| Entité | Description | Code installateur requis |
 | --- | --- | --- | :---: |
-| `button.reinitialiser_defaut_alarme` | Réinitialise les défauts d’alarme (mouvement, ouverture, arrachement) | 2.0.7 | Non |
-| `button.reinitialiser_defaut_liaison_radio` | Réinitialise les défauts de liaison radio | 2.0.7 | Non |
-| `button.reinitialiser_defaut_piles` | Réinitialise les défauts de piles | 2.0.7 | Non |
-| `button.refresh` | Force une actualisation manuelle | 2.0.13 | Non |
-| `button.lire_la_date_et_l_heure_de_la_centrale` | Lit la date et l’heure de la centrale | 2.1.x | Oui |
-| `button.synchroniser_la_date_et_l_heure` | Synchronise la centrale avec l’heure locale de Home Assistant | 2.1.x | Oui |
-| `button.ouvrir_la_memoire` | Met la centrale en pause pendant 2 minutes pour faciliter sa maintenance. Si et seulement si l’action réussi la centrale émet un bip. Voir les automatisations dédiées [ici](https://github.com/AuroreVgn/somfy-protexial/wiki/P%C3%A9le%E2%80%90m%C3%A8le-d'automatisations-utiles#remplacement-des-piles-de-la-centrale). | 2.2.2 | Oui |
-| `button.fermer_la_memoire` | Permet de sortir la centrale du mode pause. | 2.2.2 | Oui |
+| `button.reinitialiser_defaut_alarme` | Réinitialise les défauts d’alarme (mouvement, ouverture, arrachement) |  Non |
+| `button.reinitialiser_defaut_liaison_radio` | Réinitialise les défauts de liaison radio |  Non |
+| `button.reinitialiser_defaut_piles` | Réinitialise les défauts de piles |  Non |
+| `button.refresh` | Force une actualisation manuelle | Non |
+| `button.lire_la_date_et_l_heure_de_la_centrale` | Lit la date et l’heure de la centrale | Oui |
+| `button.synchroniser_la_date_et_l_heure` | Synchronise la centrale avec l’heure locale de Home Assistant |Oui |
+| `button.ouvrir_la_memoire` | Met la centrale en pause pendant 2 minutes pour faciliter sa maintenance. Si et seulement si l’action réussi la centrale émet un bip. Voir les automatisations dédiées [ici](https://github.com/AuroreVgn/somfy-protexial/wiki/P%C3%A9le%E2%80%90m%C3%A8le-d'automatisations-utiles#remplacement-des-piles-de-la-centrale). | Oui |
+| `button.fermer_la_memoire` | Permet de sortir la centrale du mode pause. | Oui |
 
 ## 🔄 Intervalle de rafraîchissement dynamique
 
