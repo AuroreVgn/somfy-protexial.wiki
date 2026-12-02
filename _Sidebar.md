@@ -5,7 +5,7 @@
 ### Documentation
 
 - [Compatibilité des centrales](Compatibilite-des-centrales)
-- [Éléments d'alarme compatibles](Éléments-d'alarme-compatibles)
+- [Éléments compatibles](Éléments-compatibles)
 - [Entités et fonctionnalités](Entites-et-fonctionnalites)
 - [Pause et maintenance des éléments](Pause-et-maintenance-des-elements)
 - [Journal des événements](Journal-des-evenements)
