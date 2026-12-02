@@ -95,7 +95,7 @@ Les informations récupérées dépendent du type d'équipement et des données 
 - ✅ Information prise en charge par l'intégration, sous réserve de sa disponibilité sur la centrale.
 - — Information non applicable ou non prise en charge pour cet équipement.
 
-* La centrale dispose de commandes spécifiques d'ouverture et de fermeture de la mémoire. Cette dernière et la mise en pause nécessitant la configuration des identifiants installateur.
+*La centrale dispose de commandes spécifiques d'ouverture et de fermeture de la mémoire. Cette dernière et la mise en pause nécessitant la configuration des identifiants installateur.
 
 ---
 
