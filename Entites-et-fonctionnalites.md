@@ -118,7 +118,7 @@ Cela garantit la compatibilité avec les automatisations, les templates et les c
 Les boutons **Ouverture de la mémoire** et **Fermeture de la mémoire** sont disponibles uniquement lorsque les identifiants Installateur sont configurés. Ils doivent être utilisés lorsque l’alarme est à l’arrêt.
 
 | Entité | Description | Code installateur requis |
-| --- | --- | --- | :---: |
+| --- | --- | --- |
 | `button.reinitialiser_defaut_alarme` | Réinitialise les défauts d’alarme (mouvement, ouverture, arrachement) |  Non |
 | `button.reinitialiser_defaut_liaison_radio` | Réinitialise les défauts de liaison radio |  Non |
 | `button.reinitialiser_defaut_piles` | Réinitialise les défauts de piles |  Non |
