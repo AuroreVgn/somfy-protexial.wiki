@@ -73,7 +73,7 @@ Selon le type d’élément, les attributs peuvent indiquer :
 - 🚪 l’état d’ouverture
 - ⏸️ l’état de pause
 
-| Entité / modèle | Équipement | Attributs | Version | Code installateur requis | PAUSE (code installateur requis) |
+| Entité / modèle | Équipement | [Attributs](https://github.com/AuroreVgn/somfy-protexial/wiki/%C3%89l%C3%A9ments-d'alarme-compatibles#-informations-disponibles-par-%C3%A9quipement) | Version | Code installateur requis | PAUSE (code installateur requis) |
 | --- | --- | --- | --- | :---: | :---: |
 | `binary_sensor.do_ouvt_xxx` | Ouverture de porte | batterie, liaison, erreur, arrachement, ouverture, pause | 2.0.0 | Non | Oui, si compatible |
 | `binary_sensor.do_vitre_ouvt_xxx` | Fenêtre / bris de vitre | batterie, liaison, erreur, arrachement, ouverture, pause | 2.0.0 | Non | Oui, si compatible |
