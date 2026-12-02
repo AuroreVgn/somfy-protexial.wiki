@@ -46,12 +46,12 @@ Si cette intégration vous permet de continuer à utiliser votre centrale Somfy 
 
 #### 📵 Anticiper la fin de la 2G et des services Somfy
 
-➡️ **[Arrêt de la 2G et des serveurs alarmsomfy.eu — étude d’impact et solutions](Arret-2G-et-serveurs-Somfy)**
+➡️ [Arrêt de la 2G et des serveurs alarmsomfy.eu — étude d’impact et solutions](Arret-2G-et-serveurs-Somfy)
 
 
 #### 🔋 Préserver les piles de la centrale
 
-➡️ **[Optimisation de la durée de vie des piles de la centrale](Optimisation-duree-de-vie-des-piles)**
+➡️ [Optimisation de la durée de vie des piles de la centrale](Optimisation-duree-de-vie-des-piles)
 
 
 ---
