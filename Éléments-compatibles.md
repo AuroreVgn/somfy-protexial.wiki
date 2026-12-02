@@ -22,7 +22,7 @@ L'intégration Somfy Protexial & Protexiom permet de récupérer les information
 | Équipement | Libellé Somfy |
 |---|---|
 | Détecteur de mouvement classique | `DM` |
-| Détecteur de mouvement pour animaux domestiques | `DM` |
+| Détecteur de mouvement pour (petits) animaux domestiques | `DM` |
 | Détecteur de mouvement avec prise d'images | `DM image` |
 
 > [!NOTE]
@@ -55,8 +55,8 @@ L'intégration Somfy Protexial & Protexiom permet de récupérer les information
 
 | Équipement | Libellé Somfy |
 |---|---|
-| Télécommande 2 touches | `TC 2` |
-| Télécommande 4 touches | `TC 4` |
+| Télécommande 2 touches (marche/arrêt) | `TC 2` |
+| Télécommande 4 touches (marche/arrêt + zones) | `TC 4` |
 | Télécommande multi-applications | `TC multi` |
 
 ### 🔑 Badges
@@ -120,12 +120,10 @@ Les équipements suivants ne disposent pas encore d'une identification spécifiq
 
 - Détecteur de mouvement extérieur
 - Détecteur de mouvement pour gros chien
-- Détecteur de bris de vitre acoustique
+- Détecteur audiosonique de bris de vitre
+- Détecteur d'ouverture de volet roulant
 - Détecteur de présence d'eau
 - Détecteur de coupure secteur
-- Détecteur de température
-- Télécommande de secours ou SOS
-- Répéteur radio
 
 Certains de ces équipements peuvent néanmoins être reconnus sous un libellé générique, notamment `DM` ou `DO`, sans nécessiter de modification de l'intégration.
 
