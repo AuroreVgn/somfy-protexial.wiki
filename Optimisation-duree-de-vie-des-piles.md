@@ -7,9 +7,13 @@ La centrale peut être sollicitée régulièrement par l’intégration. Cette p
 L’alimentation secteur ne sert que pour l’alimentation du module Ethernet et le test de coupure secteur, pas pour alimenter la centrale.
 
 ## Modifications matérielles 
-* Proposé par [hexa7](https://forum.hacf.fr/u/hexa7) sur HACF [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/188) et [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/191)
 
-* Autre proposition par [csercl](https://forum.hacf.fr/u/csercl/summary) sur HACF [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/366) et [là](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/369) validé par [Rom1G21](https://forum.hacf.fr/u/rom1g21/summary) [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/370)
+Plusieurs propositions ont été émise sur le forum HACF : 
+
+* [hexa7](https://forum.hacf.fr/u/hexa7) [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/188) et [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/191)
+
+* [csercl](https://forum.hacf.fr/u/csercl/summary) [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/366) et [là](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/369) validé par [Rom1G21](https://forum.hacf.fr/u/rom1g21/summary) [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/370)
+* [dubido38](https://forum.hacf.fr/u/dubido38) [ici](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/410)
 
 ## Modifications logicielles
 
