@@ -112,6 +112,43 @@ Cela garantit la compatibilité avec les automatisations, les templates et les c
 > [!IMPORTANT]
 > Il est recommandé d'utiliser ces clés techniques dans les automatisations et templates plutôt que leur traduction affichée par une interface utilisateur.
 
+### 🚪 Capteurs dédiés à l’ouverture des ouvrants
+
+L’intégration peut créer un capteur binaire supplémentaire pour chaque détecteur d’ouverture compatible.
+
+Ce capteur est distinct du capteur général de l’équipement et permet de connaître directement l’état physique de l’ouvrant, sans avoir à interpréter les autres informations du détecteur.
+
+| Entité | Description |
+| --- | --- |
+| `binary_sensor.<identifiant>_opening` | État physique de l’ouvrant : ouvert ou fermé |
+
+**États possibles :**
+
+| État | Signification |
+| --- | --- |
+| `on` | Ouvrant ouvert |
+| `off` | Ouvrant fermé |
+| `unavailable` | État indisponible ou information non reçue |
+
+**Exemple :**
+
+Pour un détecteur dont l’entité générale est `binary_sensor.somfy_protexial_garage`, le capteur dédié sera :
+
+```yaml
+binary_sensor.somfy_protexial_garage_opening
+```
+
+Différence entre les deux capteurs :
+- Capteur général : conserve les informations et le comportement historique du détecteur, notamment les défauts et la mémoire d’intrusion.
+- Capteur dédié, suffixé avec `_opening` : indique uniquement si l’ouvrant est physiquement ouvert ou fermé.
+Ainsi, un détecteur peut conserver une mémoire d’intrusion alors que son capteur `_opening` indique que la porte ou la fenêtre est bien fermée.
+
+Configuration : 
+La création de ces capteurs est pilotée par l’option "Capteurs dédiés à l’ouverture", activée par défaut. Elle peut être modifiée lors de la configuration initiale ou depuis les options de l’intégration.
+
+> [!NOTE]
+> Ces capteurs utilisent les données déjà récupérées par l’intégration. Leur création n’entraîne aucune interrogation supplémentaire de la centrale.
+
 
 ## 🔘 Boutons
 
